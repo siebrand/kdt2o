@@ -52,6 +52,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      # .npmrc omits the optional dependencies, which the site does not ship (tests/test_vendored_libraries.py).
       - name: Audit the browser libraries in package-lock.json
         run: npm audit --audit-level=moderate
 

@@ -58,7 +58,8 @@ python3 scripts/vendor_dependencies.py
 Commit the updated files in `public/vendor/` with the lockfile change. The CI
 `vendored-dependencies` job runs `scripts/vendor_dependencies.py --check` and
 fails while a copy does not match the locked version. Then run the browser
-tests, which cover both PDF downloads.
+tests, which cover both PDF downloads. A new optional dependency of jsPDF needs
+a marker in `tests/test_vendored_libraries.py`; that test names it.
 
 ## Security checks
 
@@ -69,7 +70,13 @@ requests, and weekly:
   vulnerabilities of moderate severity or higher.
 - `pip-audit` checks the Python test dependencies and the validator's
   `jsonschema` dependency.
-- `npm audit` checks the browser libraries in `package-lock.json`.
+- `npm audit` checks the browser libraries in `package-lock.json` that the
+  site ships. `.npmrc` sets `omit=optional`: jsPDF loads its optional
+  dependencies (DOMPurify, html2canvas, canvg, and core-js) only for
+  `doc.html()` and SVG images, which the planner does not use, so `npm ci`
+  does not install them and `npm audit` does not check them.
+  `tests/test_vendored_libraries.py` fails when a vendored file bundles one of
+  them or the planner starts to use those jsPDF features.
 - Grype scans the built Nginx image and fails on fixable vulnerabilities of
   high severity or higher. The results appear under code scanning.
 
