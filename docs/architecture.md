@@ -119,6 +119,12 @@ and every import of a module has the same URL, so the browser loads each module
 once. The files in the repository carry no version query, and the application
 fetches `recipes.json` with revalidation.
 
+The Pages workflow has two jobs. `build` stamps the version and uploads
+`public/` as the Pages artifact with read access only; `deploy` has the Pages
+permissions and publishes that artifact. The artifact is thus complete before
+the deployment looks for it, and "Re-run failed jobs" repeats only the
+deployment with the same artifact.
+
 GitHub Pages and the Docker image serve the static files in `public/` directly.
 The canonical changelog is `public/CHANGELOG.md`; `public/changelog.html` renders
 that same-origin file. No second changelog source or build-time copy is needed.
