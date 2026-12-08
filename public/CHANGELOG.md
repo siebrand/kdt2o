@@ -4,6 +4,8 @@ De belangrijkste verbeteringen voor de planner en recepten.
 
 ## 8 december 2026
 
+- Heb je iets van de boodschappenlijst al in huis? Klik op **Heb ik al**. Het product verdwijnt van de lijst en staat
+  onder "Heb ik al". Met **Toch kopen** zet je het terug.
 - Producten die je meestal in huis hebt, zoals zout, olie, mosterd en gedroogde kruiden, staan niet meer op de
   boodschappenlijst. Onder de lijst zie je hoeveel je ervan nodig hebt, zodat je je voorraad kunt controleren.
 - De koppeling naar je weekmenu is ongeveer een derde korter. Oudere koppelingen blijven werken.

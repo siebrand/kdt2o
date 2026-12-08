@@ -1,5 +1,5 @@
 // The state of the page that the modules share: the recipes and the weekly plan.
-import {loadPlan, loadShoppingExclusions} from "./plan.js";
+import {loadItemCodes, loadPlan, loadShoppingExclusions} from "./plan.js";
 import {shoppingPlan, sortedShoppingItems, splitShoppingList} from "./shopping.js";
 
 const hasPlanner = document.querySelector("#planner") !== null;
@@ -8,6 +8,8 @@ export const state = {
     plan: hasPlanner ? loadPlan() : {},
     // The ids of the planned recipes that the user leaves off the shopping list.
     excludedRecipeIds: hasPlanner ? loadShoppingExclusions() : new Set(),
+    // The codes of the shopping-list items that the user already has (shoppingItemCode() in shopping.js).
+    haveItemCodes: hasPlanner ? loadItemCodes() : new Set(),
     activeSlot: null,
     pendingRecipe: null,
     shoppingWarnings: []
@@ -23,9 +25,9 @@ export function currentShoppingItems() {
     return sortedShoppingItems(shoppingPlan(state.plan, state.excludedRecipeIds), recipeById, state.shoppingWarnings);
 }
 
-// The shopping list of the current plan: the items to buy and the staples.
+// The shopping list of the current plan: the items to buy, the staples, and the items the user already has.
 export function currentShoppingList() {
-    return splitShoppingList(currentShoppingItems());
+    return splitShoppingList(currentShoppingItems(), state.haveItemCodes);
 }
 
 // The planned recipes, once each, in the order of the week, and whether the shopping list counts them.

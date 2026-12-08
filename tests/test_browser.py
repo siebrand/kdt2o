@@ -180,7 +180,7 @@ def open_planner(page: Page, url: str, status: str | re.Pattern = EMPTY_STATUS) 
 def shopping_list(page: Page) -> list[str]:
     page.locator("#show-shopping-list").click()
     expect(page.locator("#shopping-list-view")).to_be_visible()
-    return [text.strip() for text in page.locator("#shopping-list-items li").all_inner_texts()]
+    return [text.strip() for text in page.locator("#shopping-list-items li label").all_inner_texts()]
 
 
 @pytest.mark.parametrize("path", ["", BASE_PATH])
@@ -618,12 +618,85 @@ def test_a_week_without_staples_has_no_staples_section(page: Page, server_url: s
     expect(page.locator("#shopping-list-staples")).to_be_hidden()
 
 
+def have_items(page: Page) -> list[str]:
+    return [text.strip() for text in page.locator("#shopping-list-have-items li span").all_text_contents()]
+
+
+def mark_as_had(page: Page, label: str) -> None:
+    page.locator("#shopping-list-items").get_by_role("button", name=f"{label}: heb ik al").click()
+
+
+def test_item_already_at_home_leaves_the_list(page: Page, server_url: str):
+    titles = {(0, "diner"): "Bloemkoolpizza", (1, "lunch"): "Clubsandwich"}
+    open_planner(page, share_url(server_url, titles), "2 maaltijdmomenten gepland.")
+    eggs = [item for item in shopping_list(page) if item.endswith(" eieren")]
+    assert eggs == ["3 eieren"], eggs
+    expect(page.locator("#shopping-list-have")).to_be_hidden()
+
+    mark_as_had(page, "3 eieren")
+    assert not [item for item in shopping_items(page) if item.endswith(" eieren")]
+    expect(page.locator("#shopping-list-have")).to_be_visible()
+    expect(page.locator("#shopping-list-have summary")).to_have_text("Heb ik al (niet op de lijst)")
+    assert have_items(page) == ["3 eieren"]
+
+    # The choice belongs to the item, not to the amount: leaving a recipe off keeps it.
+    recipe_toggle(page, "Clubsandwich").uncheck()
+    assert have_items(page) == ["1 ei"]
+    recipe_toggle(page, "Clubsandwich").check()
+
+    page.reload()
+    shopping_list(page)
+    assert have_items(page) == ["3 eieren"]
+
+    link = copied_menu_link(page)
+    page.evaluate("localStorage.clear()")
+    page.goto("about:blank")
+    open_planner(page, link, "2 maaltijdmomenten gepland.")
+    shopping_list(page)
+    assert have_items(page) == ["3 eieren"]
+
+    with page.expect_download() as download_info:
+        page.locator("#download-shopping-list").click()
+    document = json.loads(Path(download_info.value.path()).read_text(encoding="utf-8"))
+    validator = Draft202012Validator(SHOPPING_LIST_SCHEMA, format_checker=Draft202012Validator.FORMAT_CHECKER)
+    assert not [error.message for error in validator.iter_errors(document)]
+    assert [item["label"] for item in document["alreadyHave"]] == ["3 eieren"]
+    assert "ei" not in [item["name"] for item in document["items"]]
+    with page.expect_download() as download_info:
+        page.locator("#download-pdf").click()
+    assert b"Heb ik al: 3 eieren." in Path(download_info.value.path()).read_bytes()
+
+    page.locator("#shopping-list-have summary").click()
+    page.locator("#shopping-list-have").get_by_role("button", name="3 eieren: toch kopen").click()
+    assert "3 eieren" in shopping_items(page)
+    expect(page.locator("#shopping-list-have")).to_be_hidden()
+
+    mark_as_had(page, "3 eieren")
+    page.locator("#clear-plan").click()
+    page.goto("about:blank")
+    open_planner(page, share_url(server_url, titles), "2 maaltijdmomenten gepland.")
+    assert "3 eieren" in shopping_list(page)
+
+
+def test_shopping_item_codes_are_fnv1a_of_name_unit_and_optional(page: Page, server_url: str):
+    page.goto(server_url)
+    codes = page.evaluate("""async () => {
+        const shopping = await import(new URL("shopping.js", document.baseURI).href);
+        return [
+            shopping.shoppingItemCode({name: "Champignons", unit: "g", optional: false, amount: 250}),
+            shopping.shoppingItemCode({name: "champignons", unit: "gram", optional: true, amount: 100}),
+            shopping.shoppingItemCode({name: "knoflook", unit: "teen", optional: false, amount: 1}),
+        ];
+    }""")
+    assert codes == [1712630523, 723822088, 585394762]
+
+
 def recipe_toggle(page: Page, title: str):
     return page.locator("#shopping-list-recipes").get_by_role("checkbox", name=title)
 
 
 def shopping_items(page: Page) -> list[str]:
-    return [text.strip() for text in page.locator("#shopping-list-items li").all_inner_texts()]
+    return [text.strip() for text in page.locator("#shopping-list-items li label").all_inner_texts()]
 
 
 def test_recipe_can_be_left_off_the_shopping_list(page: Page, server_url: str):
@@ -827,7 +900,7 @@ def shopping_list_by_section(page: Page) -> dict[str, list[str]]:
     page.locator("#show-shopping-list").click()
     expect(page.locator("#shopping-list-view")).to_be_visible()
     rows = page.locator("#shopping-list-items li").evaluate_all(
-        "(rows) => rows.map((row) => [row.parentElement.previousElementSibling?.tagName === 'H4', row.textContent.trim()])")
+        "(rows) => rows.map((row) => [row.parentElement.previousElementSibling?.tagName === 'H4', row.querySelector('label').textContent.trim()])")
     return {
         "needed": [text for optional, text in rows if not optional],
         "optional": [text for optional, text in rows if optional],

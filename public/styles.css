@@ -239,6 +239,24 @@ body {
     font-weight: 700;
 }
 
+.shopping-list li {
+    display: flex;
+    gap: .6rem;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.shopping-list .item-action {
+    flex: none;
+    padding: .2rem .6rem;
+    border: 1px solid #c9d3c2;
+    border-radius: .5rem;
+    background: #fff;
+    color: #285d4b;
+    font-size: .85rem;
+    cursor: pointer;
+}
+
 .shopping-list-view>.actions {
     margin-bottom: 1rem;
 }

@@ -270,11 +270,22 @@ export function isStaple(item) {
     return STAPLES.has(normalizeShoppingName(item.name));
 }
 
-// Splits the sorted totals into the items to buy and the staples.
-export function splitShoppingList(items) {
+// The code of a shopping-list total: the 32-bit FNV-1a hash of its normalized name, its normalized unit, and whether
+// it is optional. It does not depend on the amount, so "heb ik al" keeps working when the amounts change.
+export function shoppingItemCode(item) {
+    const key = normalizeShoppingName(item.name) + "::" + normalizeShoppingUnit(item.unit) + (item.optional ? "::optioneel" : "");
+    let hash = 0x811c9dc5;
+    for (const byte of new TextEncoder().encode(key)) hash = Math.imul(hash ^ byte, 0x01000193);
+    return hash >>> 0;
+}
+
+// Splits the sorted totals into the items to buy, the staples, and the items whose code is in haveCodes.
+export function splitShoppingList(items, haveCodes = new Set()) {
+    const have = (item) => !isStaple(item) && haveCodes.has(shoppingItemCode(item));
     return {
-        items: items.filter((item) => !isStaple(item)),
-        staples: items.filter(isStaple)
+        items: items.filter((item) => !isStaple(item) && !have(item)),
+        staples: items.filter(isStaple),
+        have: items.filter(have)
     };
 }
 

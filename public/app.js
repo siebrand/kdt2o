@@ -3,7 +3,7 @@ import {createPdf, createSingleRecipePdf} from "./pdf.js";
 import {DAYS, MEALS, PLAN_STORAGE_KEY, PLAN_STORAGE_VERSION, compactPlan, compactShoppingExclusions, dayName, encodeShareFragment, isMultiDay, planKey, planKeyMeal, plannedDays, resolvePlanRecipeTokens, resolveShoppingExclusionTokens, shortDayName} from "./plan.js";
 import {nearestMove, planSelectionMove} from "./planning.js";
 import {addPreparationTime, attachSharedRecipeComponents, ingredientLabel, methodSteps, recipeEquipment, recipeIsAvailable, recipeMetadataLabel, recipeSourceUrl, recipeTimingLabel, recipeVariantForDay, shuffleRecipes, sortIngredientsForDisplay} from "./recipes.js";
-import {shoppingCategory, shoppingIngredientLabel} from "./shopping.js";
+import {shoppingCategory, shoppingIngredientLabel, shoppingItemCode} from "./shopping.js";
 import {downloadJson, planShoppingListDocument} from "./shopping-export.js";
 import {currentShoppingList, plannedRecipes, recipeById, state} from "./state.js";
 
@@ -30,6 +30,8 @@ const singleRecipeSearch = document.querySelector("#single-recipe-search");
 const shoppingListItems = document.querySelector("#shopping-list-items");
 const shoppingListRecipeOptions = document.querySelector("#shopping-list-recipe-options");
 const shoppingListStaples = document.querySelector("#shopping-list-staples");
+const shoppingListHave = document.querySelector("#shopping-list-have");
+const shoppingListHaveItems = document.querySelector("#shopping-list-have-items");
 const shoppingListStapleItems = document.querySelector("#shopping-list-staple-items");
 const notifications = document.querySelector("#notifications");
 const recipePanel = document.querySelector("#recipe-panel");
@@ -44,7 +46,7 @@ let appVersionId = null;
 
 function shareablePlanUrl() {
     const url = new URL(window.location.href);
-    url.hash = encodeShareFragment(state.plan, state.excludedRecipeIds);
+    url.hash = encodeShareFragment(state.plan, state.excludedRecipeIds, state.haveItemCodes);
     return url.toString();
 }
 
@@ -71,7 +73,8 @@ function savePlan() {
     localStorage.setItem(PLAN_STORAGE_KEY, JSON.stringify({
         version: PLAN_STORAGE_VERSION,
         plan: compactPlan(state.plan),
-        ...(excluded ? {excluded} : {})
+        ...(excluded ? {excluded} : {}),
+        ...(state.haveItemCodes.size ? {have: [...state.haveItemCodes].sort((a, b) => a - b)} : {})
     }));
     removeShareLink();
 }
@@ -512,7 +515,15 @@ function renderShoppingList() {
     let currentCategory = "";
     let requiredList;
     let optionalList;
-    const {items, staples} = currentShoppingList();
+    const {items, staples, have} = currentShoppingList();
+    shoppingListHave.hidden = !have.length;
+    shoppingListHaveItems.replaceChildren(...have.map((item) => {
+        const row = document.createElement("li");
+        const label = shoppingIngredientLabel(item, false);
+        row.append(Object.assign(document.createElement("span"), {textContent: label}),
+            itemActionButton(MESSAGES.buyAnyway, MESSAGES.buyAnywayLabel(label), () => setHaveItem(item, false)));
+        return row;
+    }));
     shoppingListStaples.hidden = !staples.length;
     shoppingListStapleItems.replaceChildren(...staples.map((item) => Object.assign(document.createElement("li"), {
         textContent: shoppingIngredientLabel(item)
@@ -544,8 +555,9 @@ function renderShoppingList() {
         const label = document.createElement("label");
         const checkbox = document.createElement("input");
         checkbox.type = "checkbox";
-        label.append(checkbox, document.createTextNode(shoppingIngredientLabel(item, false)));
-        row.append(label);
+        const text = shoppingIngredientLabel(item, false);
+        label.append(checkbox, document.createTextNode(text));
+        row.append(label, itemActionButton(MESSAGES.haveItem, MESSAGES.haveItemLabel(text), () => setHaveItem(item, true)));
         (item.optional ? optionalList : requiredList).append(row);
     });
     if (!items.length) {
@@ -556,9 +568,33 @@ function renderShoppingList() {
     }
 }
 
+function itemActionButton(text, label, onClick) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "item-action";
+    button.textContent = text;
+    button.setAttribute("aria-label", label);
+    button.addEventListener("click", onClick);
+    return button;
+}
+
+// Marks a shopping-list item as already at home, or puts it back on the list. Focus goes to the section the item
+// leaves, so a keyboard user can go on there.
+function setHaveItem(item, have) {
+    const code = shoppingItemCode(item);
+    if (have) state.haveItemCodes.add(code);
+    else state.haveItemCodes.delete(code);
+    savePlan();
+    renderShoppingList();
+    const target = have
+        ? shoppingListItems.querySelector(".item-action") || shoppingListHave.querySelector("summary")
+        : shoppingListHaveItems.querySelector(".item-action") || shoppingListItems.querySelector(".item-action");
+    target?.focus();
+}
+
 function downloadShoppingList() {
     const document_ = planShoppingListDocument(state.plan, state.recipes,
-        {version: appVersionId, excludedRecipeIds: state.excludedRecipeIds});
+        {version: appVersionId, excludedRecipeIds: state.excludedRecipeIds, itemCodes: state.haveItemCodes});
     downloadJson(document_, MESSAGES.shoppingListFilename);
 }
 
@@ -724,6 +760,7 @@ if (hasPlanner) {
     document.querySelector("#clear-plan").addEventListener("click", () => {
         state.plan = {};
         state.excludedRecipeIds = new Set();
+        state.haveItemCodes = new Set();
         savePlan();
         render();
     });

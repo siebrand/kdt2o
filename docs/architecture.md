@@ -30,7 +30,11 @@ or server-side planning state.
    Staples, products that most households always have (`STAPLES` in
    `shopping.js`), are never on the shopping list. The shopping-list view lists
    them in a collapsed section with their totals, the PDF names them, and the
-   JSON download has them as `staples`. See
+   JSON download has them as `staples`. The user can mark an item as already at
+   home ("heb ik al"); it moves to a collapsed section, and the PDF and the JSON
+   (`alreadyHave`) list it separately. The choice is a 32-bit code of the
+   item's name, unit, and optional flag, saved with the plan and in the share
+   link, so it stays when the amounts change. See
    `docs/design/shopping-list-staples.md`. Opening a share link saves nothing. The first change saves the
    plan in `localStorage` and removes the link from the address bar, so a reload
    keeps the change.

@@ -85,14 +85,18 @@ export async function createPdf() {
     doc.setFontSize(10);
     let y = 36;
     const leftOut = plannedRecipes().filter(({excluded}) => excluded).map(({recipe}) => recipe?.title || MESSAGES.unknownRecipe);
-    const {items: shoppingItems, staples} = currentShoppingList();
+    const {items: shoppingItems, staples, have} = currentShoppingList();
     doc.setTextColor(70, 80, 70);
     if (leftOut.length) y = addWrapped(doc, MESSAGES.shoppingListLeftOut(leftOut), margin, y, width - margin * 2) + 2;
     if (staples.length) {
         const labels = staples.map((item) => shoppingIngredientLabel(item));
         y = addWrapped(doc, MESSAGES.shoppingListStaples(labels), margin, y, width - margin * 2) + 2;
     }
-    if (leftOut.length || staples.length) y += 2;
+    if (have.length) {
+        const labels = have.map((item) => shoppingIngredientLabel(item, false));
+        y = addWrapped(doc, MESSAGES.shoppingListHave(labels), margin, y, width - margin * 2) + 2;
+    }
+    if (leftOut.length || staples.length || have.length) y += 2;
     doc.setTextColor(40, 45, 40);
     let currentCategory = "";
     shoppingItems.forEach((item) => {

@@ -25,7 +25,7 @@ function exportQuantity(item) {
 // items are the sorted totals of sortedShoppingItems(); recipes are the planned recipes that the list counts, once
 // each; excludedRecipes are the planned recipes that the user left off the list.
 export function shoppingListDocument(items, recipes, {
-    version = null, createdAt = new Date(), excludedRecipes = [], staples = []
+    version = null, createdAt = new Date(), excludedRecipes = [], staples = [], alreadyHave = []
 } = {}) {
     const exportItem = (item) => ({
         name: normalizeShoppingName(item.name),
@@ -43,21 +43,24 @@ export function shoppingListDocument(items, recipes, {
         recipes: recipes.map((recipe) => ({id: recipe.id, title: recipe.title})),
         excludedRecipes: excludedRecipes.map((recipe) => ({id: recipe.id, title: recipe.title})),
         items: items.map(exportItem),
-        staples: staples.map(exportItem)
+        staples: staples.map(exportItem),
+        alreadyHave: alreadyHave.map(exportItem)
     };
 }
 
 // The document of a plan. recipes are all recipes, with the shared subrecipes attached
 // (attachSharedRecipeComponents() in recipes.js). excludedRecipeIds are the planned recipes that the user leaves off
 // the list, as in shoppingExclusionsFromShareHash() of plan.js. The browser and shop-at-picnic both use this function.
-export function planShoppingListDocument(plan, recipes, {excludedRecipeIds = new Set(), ...options} = {}) {
+// itemCodes are the codes of the items the user already has (itemCodesFromShareHash() of plan.js).
+export function planShoppingListDocument(plan, recipes, {excludedRecipeIds = new Set(), itemCodes = new Set(), ...options} = {}) {
     const byId = new Map(recipes.map((recipe) => [recipe.id, recipe]));
     const findRecipe = (id) => byId.get(id);
-    const {items, staples} = splitShoppingList(sortedShoppingItems(shoppingPlan(plan, excludedRecipeIds), findRecipe));
+    const {items, staples, have} = splitShoppingList(
+        sortedShoppingItems(shoppingPlan(plan, excludedRecipeIds), findRecipe), itemCodes);
     const plannedIds = [...new Set(Object.values(plan).map((item) => item.recipeId))];
     const counted = plannedIds.filter((id) => !excludedRecipeIds.has(id)).map(findRecipe).filter(Boolean);
     const excludedRecipes = plannedIds.filter((id) => excludedRecipeIds.has(id)).map(findRecipe).filter(Boolean);
-    return shoppingListDocument(items, counted, {...options, excludedRecipes, staples});
+    return shoppingListDocument(items, counted, {...options, excludedRecipes, staples, alreadyHave: have});
 }
 
 // Downloads a document as a JSON file. Only the browser application uses this function.

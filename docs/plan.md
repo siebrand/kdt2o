@@ -77,6 +77,8 @@ The following features are complete and have been moved below the open work:
 - [x] Random recipe ordering in the recipe selection.
 - [x] Equipment lists and advance notices, such as "de dag ervoor", on recipe
   pages and in the planner.
+- [x] "Heb ik al": an item of this week's list can be marked as already at
+  home, saved with the plan and in the share link.
 - [x] Staples ("Altijd in huis") are never on the shopping list; the list
   shows them separately with their totals.
 - [x] Compact share links (version 5, ADR 0011); version 4 links stay readable.

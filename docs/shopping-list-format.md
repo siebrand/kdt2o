@@ -60,6 +60,7 @@ The key words "must", "must not", "should", and "may" are to be interpreted as d
 | `excludedRecipes` | array of objects | Optional. The planned recipes that the user left off the list, with `id` and `title`. Their ingredients are not in `items`. |
 | `items`         | array of objects | The shopping-list totals, in the order the planner lists them.                |
 | `staples`       | array of objects | Optional. The totals of staples, products that most households always have, such as salt, oil, and dried herbs. They have the shape of `items` and are not in `items`, so a consumer must not buy them. |
+| `alreadyHave`   | array of objects | Optional. The totals that the user marked as already at home ("heb ik al"). They have the shape of `items` and are not in `items`, so a consumer must not buy them. |
 
 ## Item
 

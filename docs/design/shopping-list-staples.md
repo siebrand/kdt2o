@@ -1,7 +1,6 @@
 # Design: staples, "heb ik al", and compact share links
 
-Status: approved by the owner on 2026-11-27. Share links of version 5 and staples are implemented; "heb ik al"
-is being implemented.
+Status: approved by the owner on 2026-11-27. Implemented on 2026-12-08.
 
 ## Goal
 
