@@ -85,6 +85,8 @@ makes a PDF file. The PDF file has a shopping list and one recipe on each page.
   next meal. Reject a candidate that is too light to be a meal.
 - A multi-day recipe uses its `days` value. The planner puts the recipe on the
   selected day and on each second day after it.
+- Staples (`STAPLES` in `public/shopping.js`) are never on the shopping list.
+  Change the list only together with `docs/design/shopping-list-staples.md`.
 - The shopping list adds quantities only when the unit and the normalized
   ingredient name are the same. It does not add a needed quantity to an
   optional quantity. It shows the optional quantity under "Optioneel".

@@ -2,8 +2,8 @@
 import {MESSAGES} from "./messages.js";
 import {DAYS, MEALS, dayName, planKey, plannedDays, shortDayName} from "./plan.js";
 import {ingredientLabel, methodSteps, recipeEquipment, recipeMetadataLabel, recipeSourceUrl, recipeTimingLabel, sortIngredientsForDisplay} from "./recipes.js";
-import {formatIngredientAmount, formatIngredientUnit, shoppingCategory} from "./shopping.js";
-import {currentShoppingItems, plannedRecipes, recipeById, reportStatus, state} from "./state.js";
+import {formatIngredientAmount, formatIngredientUnit, shoppingCategory, shoppingIngredientLabel} from "./shopping.js";
+import {currentShoppingList, plannedRecipes, recipeById, reportStatus, state} from "./state.js";
 
 export function addWrapped(doc, text, x, y, maxWidth, lineHeight = 6) {
     const lines = doc.splitTextToSize(String(text || ""), maxWidth);
@@ -85,12 +85,15 @@ export async function createPdf() {
     doc.setFontSize(10);
     let y = 36;
     const leftOut = plannedRecipes().filter(({excluded}) => excluded).map(({recipe}) => recipe?.title || MESSAGES.unknownRecipe);
-    if (leftOut.length) {
-        doc.setTextColor(70, 80, 70);
-        y = addWrapped(doc, MESSAGES.shoppingListLeftOut(leftOut), margin, y, width - margin * 2) + 4;
-        doc.setTextColor(40, 45, 40);
+    const {items: shoppingItems, staples} = currentShoppingList();
+    doc.setTextColor(70, 80, 70);
+    if (leftOut.length) y = addWrapped(doc, MESSAGES.shoppingListLeftOut(leftOut), margin, y, width - margin * 2) + 2;
+    if (staples.length) {
+        const labels = staples.map((item) => shoppingIngredientLabel(item));
+        y = addWrapped(doc, MESSAGES.shoppingListStaples(labels), margin, y, width - margin * 2) + 2;
     }
-    const shoppingItems = currentShoppingItems();
+    if (leftOut.length || staples.length) y += 2;
+    doc.setTextColor(40, 45, 40);
     let currentCategory = "";
     shoppingItems.forEach((item) => {
         if (y > height - 25) {

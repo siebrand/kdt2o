@@ -554,6 +554,70 @@ def test_shopping_list_keeps_an_ingredient_with_two_units_apart(page: Page, serv
     assert [item for item in items if item.endswith(" bloemkool")] == ["1 stuk bloemkool", "300 gram bloemkool"]
 
 
+def staple_items(page: Page) -> list[str]:
+    return [text.strip() for text in page.locator("#shopping-list-staple-items li").all_text_contents()]
+
+
+STAPLE_NAMES = ("olijfolie", "peper en zout", "zout", "peper", "mosterd", "sojasaus", "kerriepoeder", "bakpoeder")
+
+
+def test_staples_are_not_on_the_shopping_list(page: Page, server_url: str):
+    titles = {(0, "diner"): "Pesto kip met snijbonen en tuinerwtjes", (1, "diner"): "Zalm in mosterdsaus"}
+    open_planner(page, share_url(server_url, titles), "2 maaltijdmomenten gepland.")
+    items = shopping_list(page)
+    assert not [item for item in items if item.split(" ")[-1] in STAPLE_NAMES or item.endswith("olijfolie")], items
+    staples = page.locator("#shopping-list-staples")
+    expect(staples.locator("summary")).to_have_text("Altijd in huis (niet op de lijst)")
+    expect(staples).not_to_have_attribute("open", "")
+    assert "90 ml extra vierge olijfolie" in staple_items(page), "45 ml for each recipe"
+
+    with page.expect_download() as download_info:
+        page.locator("#download-shopping-list").click()
+    document = json.loads(Path(download_info.value.path()).read_text(encoding="utf-8"))
+    validator = Draft202012Validator(SHOPPING_LIST_SCHEMA, format_checker=Draft202012Validator.FORMAT_CHECKER)
+    assert not [error.message for error in validator.iter_errors(document)]
+    assert [item["label"] for item in document["items"]] == items
+    assert "extra vierge olijfolie" in [item["name"] for item in document["staples"]]
+    assert "extra vierge olijfolie" not in [item["name"] for item in document["items"]]
+
+    with page.expect_download() as download_info:
+        page.locator("#download-pdf").click()
+    assert b"Altijd in huis: " in Path(download_info.value.path()).read_bytes()
+
+
+DESIGN_STAPLES = {
+    "peper en zout", "zout", "peper", "olijfolie", "extra vierge olijfolie", "azijn", "witte wijnazijn",
+    "balsamicoazijn", "kruidenazijn", "mosterd", "sojasaus", "mayonaise", "sambal", "groentebouillon",
+    "groentebouillonblokje", "bouillonblokje", "bouillon", "visbouillonblokje", "bakpoeder", "cayennepeper",
+    "chilivlokken", "chilipoeder", "chinese vijfkruidenpoeder", "italiaanse kruiden", "gedroogde italiaanse kruiden",
+    "provençaalse kruiden", "tijm", "gedroogde tijm", "oregano", "gemberpoeder", "kaneelpoeder", "kerrie",
+    "kerriepoeder", "knoflookpoeder", "komijn", "komijnzaad", "kruidnagel", "kurkuma", "nootmuskaat", "paprikapoeder",
+    "paprikavlokken", "shoarmakruiden", "venkelzaad", "viskruiden",
+}
+
+
+def test_staples_match_the_design(page: Page, server_url: str):
+    page.goto(server_url)
+    staples = page.evaluate("""async () => {
+        const shopping = await import(new URL("shopping.js", document.baseURI).href);
+        return [...shopping.STAPLES];
+    }""")
+    assert set(staples) == DESIGN_STAPLES
+    design = (ROOT / "docs" / "design" / "shopping-list-staples.md").read_text(encoding="utf-8")
+    assert all(name in design.lower() for name in DESIGN_STAPLES)
+
+
+def test_a_week_without_staples_has_no_staples_section(page: Page, server_url: str):
+    recipes = [{**recipe, "ingredients": [i for i in recipe["ingredients"] if i["name"].lower() not in DESIGN_STAPLES]}
+               if recipe["title"] == "Bloemkoolpizza" else recipe for recipe in RECIPES]
+    page.route("**/recipes.json", lambda route: route.fulfill(
+        body=json.dumps(recipes, ensure_ascii=False), content_type="application/json"))
+    open_planner(page, share_url(server_url, {(0, "diner"): "Bloemkoolpizza"}), "1 maaltijdmomenten gepland.")
+    shopping_list(page)
+    expect(page.locator("#shopping-list-staples")).to_have_count(1)
+    expect(page.locator("#shopping-list-staples")).to_be_hidden()
+
+
 def recipe_toggle(page: Page, title: str):
     return page.locator("#shopping-list-recipes").get_by_role("checkbox", name=title)
 
@@ -783,7 +847,7 @@ def test_needed_and_optional_amounts_stay_apart(page: Page, server_url: str, piz
 def test_recipe_subrecipe_ingredients_are_counted_once(page: Page, server_url: str):
     title = "Pesto kip met snijbonen en tuinerwtjes"
     open_planner(page, share_url(server_url, {(0, "diner"): title}), "1 maaltijdmomenten gepland.")
-    items = shopping_list(page)
+    items = shopping_list(page) + staple_items(page)
     # The pesto ingredients come from the subrecipe only; the olive oil adds 30 ml for the chicken and 15 ml pesto.
     for expected in ("1 teen knoflook", "40 gram pijnboompitten", "30 gram verse basilicum",
                      "30 gram Parmezaanse kaas", "45 ml extra vierge olijfolie"):

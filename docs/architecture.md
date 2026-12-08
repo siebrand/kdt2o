@@ -26,7 +26,12 @@ or server-side planning state.
    example when the groceries are already at home. The recipe stays in the plan
    and in the PDF; the shopping list, the shopping-list PDF page, and the JSON
    download leave its ingredients out, and shared subrecipes are recounted. The
-   choice is saved with the plan in `localStorage` and in the share link. Opening a share link saves nothing. The first change saves the
+   choice is saved with the plan in `localStorage` and in the share link.
+   Staples, products that most households always have (`STAPLES` in
+   `shopping.js`), are never on the shopping list. The shopping-list view lists
+   them in a collapsed section with their totals, the PDF names them, and the
+   JSON download has them as `staples`. See
+   `docs/design/shopping-list-staples.md`. Opening a share link saves nothing. The first change saves the
    plan in `localStorage` and removes the link from the address bar, so a reload
    keeps the change.
 6. The browser can filter one recipe by meal, show recipe details as HTML, and generate a single-recipe PDF. A recipe

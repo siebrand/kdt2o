@@ -27,6 +27,7 @@ export const MESSAGES = {
     shoppingListEmpty: "Er staan geen boodschappen op de lijst.",
     notOnShoppingList: "Niet op de boodschappenlijst",
     shoppingListLeftOut: (titles) => `Niet op de lijst: ${titles.join(", ")}.`,
+    shoppingListStaples: (labels) => `Altijd in huis: ${labels.join(", ")}.`,
     optionalHeading: "Optioneel",
     optionalPrefix: "optioneel: ",
     checkUnit: (name) => `Controleer de eenheid van ${name}.`,

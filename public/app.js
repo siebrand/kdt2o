@@ -5,7 +5,7 @@ import {nearestMove, planSelectionMove} from "./planning.js";
 import {addPreparationTime, attachSharedRecipeComponents, ingredientLabel, methodSteps, recipeEquipment, recipeIsAvailable, recipeMetadataLabel, recipeSourceUrl, recipeTimingLabel, recipeVariantForDay, shuffleRecipes, sortIngredientsForDisplay} from "./recipes.js";
 import {shoppingCategory, shoppingIngredientLabel} from "./shopping.js";
 import {downloadJson, planShoppingListDocument} from "./shopping-export.js";
-import {currentShoppingItems, plannedRecipes, recipeById, state} from "./state.js";
+import {currentShoppingList, plannedRecipes, recipeById, state} from "./state.js";
 
 const UNDO_TIMEOUT_MS = 10000;
 const VERSION_PATTERN = /^[0-9]{4}-[0-9]{2}-[0-9]{2}\.[0-9]{12,}-[0-9a-f]{40}$/;
@@ -29,6 +29,8 @@ const shoppingListView = document.querySelector("#shopping-list-view");
 const singleRecipeSearch = document.querySelector("#single-recipe-search");
 const shoppingListItems = document.querySelector("#shopping-list-items");
 const shoppingListRecipeOptions = document.querySelector("#shopping-list-recipe-options");
+const shoppingListStaples = document.querySelector("#shopping-list-staples");
+const shoppingListStapleItems = document.querySelector("#shopping-list-staple-items");
 const notifications = document.querySelector("#notifications");
 const recipePanel = document.querySelector("#recipe-panel");
 const appVersion = document.querySelector("#app-version");
@@ -510,7 +512,11 @@ function renderShoppingList() {
     let currentCategory = "";
     let requiredList;
     let optionalList;
-    const items = currentShoppingItems();
+    const {items, staples} = currentShoppingList();
+    shoppingListStaples.hidden = !staples.length;
+    shoppingListStapleItems.replaceChildren(...staples.map((item) => Object.assign(document.createElement("li"), {
+        textContent: shoppingIngredientLabel(item)
+    })));
     items.forEach((item) => {
         const category = shoppingCategory(item);
         if (category !== currentCategory) {

@@ -227,6 +227,18 @@ body {
     margin: 0 0 .5rem;
 }
 
+.shopping-list-extra {
+    margin-top: 1rem;
+    padding: .5rem 1rem;
+    border: 1px solid #dfe4d9;
+    border-radius: .7rem;
+}
+
+.shopping-list-extra summary {
+    cursor: pointer;
+    font-weight: 700;
+}
+
 .shopping-list-view>.actions {
     margin-bottom: 1rem;
 }

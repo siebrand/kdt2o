@@ -59,6 +59,11 @@
         }
       }
     },
+    "staples": {
+      "description": "Optional. The totals of products that most households always have, such as salt and dried herbs. They are not in items, so a consumer does not buy them.",
+      "type": "array",
+      "items": {"$ref": "#/$defs/item"}
+    },
     "items": {
       "description": "The shopping-list totals, in the order of the planner's shopping list.",
       "type": "array",

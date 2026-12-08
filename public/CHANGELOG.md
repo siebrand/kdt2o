@@ -4,6 +4,8 @@ De belangrijkste verbeteringen voor de planner en recepten.
 
 ## 8 december 2026
 
+- Producten die je meestal in huis hebt, zoals zout, olie, mosterd en gedroogde kruiden, staan niet meer op de
+  boodschappenlijst. Onder de lijst zie je hoeveel je ervan nodig hebt, zodat je je voorraad kunt controleren.
 - De koppeling naar je weekmenu is ongeveer een derde korter. Oudere koppelingen blijven werken.
 
 ## 27 november 2026

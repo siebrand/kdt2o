@@ -252,6 +252,32 @@ export function shoppingCategory(item) {
     return "Overig";
 }
 
+// Products that most households always have, which recipes use in small amounts. They are never on the shopping
+// list; the planner lists them separately. docs/design/shopping-list-staples.md explains the choice.
+export const STAPLES = new Set([
+    "peper en zout", "zout", "peper",
+    "olijfolie", "extra vierge olijfolie", "azijn", "witte wijnazijn", "balsamicoazijn", "kruidenazijn",
+    "mosterd", "sojasaus", "mayonaise", "sambal",
+    "groentebouillon", "groentebouillonblokje", "bouillonblokje", "bouillon", "visbouillonblokje",
+    "bakpoeder",
+    "cayennepeper", "chilivlokken", "chilipoeder", "chinese vijfkruidenpoeder", "italiaanse kruiden",
+    "gedroogde italiaanse kruiden", "provençaalse kruiden", "tijm", "gedroogde tijm", "oregano", "gemberpoeder",
+    "kaneelpoeder", "kerrie", "kerriepoeder", "knoflookpoeder", "komijn", "komijnzaad", "kruidnagel", "kurkuma",
+    "nootmuskaat", "paprikapoeder", "paprikavlokken", "shoarmakruiden", "venkelzaad", "viskruiden"
+]);
+
+export function isStaple(item) {
+    return STAPLES.has(normalizeShoppingName(item.name));
+}
+
+// Splits the sorted totals into the items to buy and the staples.
+export function splitShoppingList(items) {
+    return {
+        items: items.filter((item) => !isStaple(item)),
+        staples: items.filter(isStaple)
+    };
+}
+
 // The part of a plan that the shopping list counts: every planned recipe except those in excludedRecipeIds.
 export function shoppingPlan(plan, excludedRecipeIds = new Set()) {
     return Object.fromEntries(Object.entries(plan).filter(([, item]) => !excludedRecipeIds.has(item?.recipeId)));
