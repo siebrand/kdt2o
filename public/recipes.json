@@ -14146,5 +14146,2123 @@
       "name": "koolhydraatarmrecept.nl",
       "url": "https://www.koolhydraatarmrecept.nl/koolhydraatarme-groentelasagne/"
     }
+  },
+  {
+    "id": "bloemkoolpap",
+    "title": "Bloemkoolpap",
+    "approved": true,
+    "categories": [
+      "ontbijt"
+    ],
+    "portions": 2,
+    "multiDay": false,
+    "preparationTime": 15,
+    "diet": [
+      "vegetarisch"
+    ],
+    "programs": [
+      "Keer Diabetes2 Om"
+    ],
+    "ingredients": [
+      {
+        "raw": "400 gram bloemkoolrijst",
+        "amount": 400,
+        "unit": "gram",
+        "name": "bloemkoolrijst",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "200 ml slagroom",
+        "amount": 200,
+        "unit": "ml",
+        "name": "slagroom",
+        "optional": false,
+        "category": "Zuivel en eieren"
+      },
+      {
+        "raw": "100 ml water",
+        "amount": 100,
+        "unit": "ml",
+        "name": "water",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "50 gram walnoten",
+        "amount": 50,
+        "unit": "gram",
+        "name": "walnoten",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "2 tl kaneel",
+        "amount": 2,
+        "unit": "tl",
+        "name": "kaneelpoeder",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "100 gram blauwe bessen",
+        "amount": 100,
+        "unit": "gram",
+        "name": "blauwe bessen",
+        "optional": false,
+        "category": "Groente en fruit"
+      }
+    ],
+    "equipment": [
+      "pan"
+    ],
+    "method": "Doe de bloemkoolrijst samen met de slagroom en het water in een pan en verwarm 10 tot 15 minuten. Blijf goed roeren totdat de bloemkoolrijst gaar is. Doe de bloemkoolpap in een bakje en garneer met de walnoten, kaneel en blauwe bessen.",
+    "notes": [
+      "Tip: ook lekker met broccolirijst."
+    ],
+    "source": {
+      "name": "Voeding Leeft",
+      "url": "https://voedingleeft.nl/"
+    }
+  },
+  {
+    "id": "boerenkoolsandwich-met-zalm",
+    "title": "Boerenkoolsandwich met zalm",
+    "approved": true,
+    "categories": [
+      "lunch"
+    ],
+    "portions": 2,
+    "multiDay": false,
+    "preparationTime": 15,
+    "ovenTime": 35,
+    "diet": [
+      "vis"
+    ],
+    "programs": [
+      "Keer Diabetes2 Om"
+    ],
+    "ingredients": [
+      {
+        "raw": "400 gram diepvries boerenkool",
+        "amount": 400,
+        "unit": "gram",
+        "name": "boerenkool (diepvries)",
+        "optional": false,
+        "category": "Diepvries"
+      },
+      {
+        "raw": "2 eieren",
+        "amount": 2,
+        "unit": "",
+        "name": "eieren",
+        "optional": false,
+        "category": "Zuivel en eieren"
+      },
+      {
+        "raw": "60 gram amandelmeel",
+        "amount": 60,
+        "unit": "gram",
+        "name": "amandelmeel",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "peper en (jozo)zout",
+        "amount": null,
+        "unit": "",
+        "name": "peper en zout",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "half bosje verse bieslook",
+        "amount": 7.5,
+        "unit": "gram",
+        "name": "bieslook",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "2 el zure room",
+        "amount": 30,
+        "unit": "ml",
+        "name": "zure room",
+        "optional": false,
+        "category": "Zuivel en eieren"
+      },
+      {
+        "raw": "100 gram gerookte zalm",
+        "amount": 100,
+        "unit": "gram",
+        "name": "gerookte zalm",
+        "optional": false,
+        "category": "Vlees, vis en vleesvervangers"
+      }
+    ],
+    "equipment": [
+      "grote ovenschaal of bakplaat",
+      "bakpapier"
+    ],
+    "method": "Laat de diepvriesboerenkool ontdooien (verwarmen hoeft niet). Verwarm de oven voor op 180 graden. Meng de ontdooide boerenkool met de eieren, het amandelmeel en een snufje peper en (jozo)zout. Bekleed een grote ovenschaal of bakplaat met bakpapier en verdeel hierin het beslag gelijkmatig. Bak het ongeveer 35 minuten. Snijd de bieslook fijn. Meng de bieslook met de zure room. Snijd het boerenkoolbrood in gelijke stukken. Beleg een stuk boerenkoolbrood met de bieslookroom en gerookte zalm.",
+    "notes": [
+      "Tip: ook lekker met hummus en restjes groente.",
+      "Tip: je kunt de boerenkool ook vervangen door (diepvries)spinazie.",
+      "Tip: koop je verse boerenkool? Maal deze dan eerst fijn in de keukenmachine of met de staafmixer."
+    ],
+    "source": {
+      "name": "Voeding Leeft",
+      "url": "https://voedingleeft.nl/"
+    }
+  },
+  {
+    "id": "chili-sin-carne-met-guacamole",
+    "title": "Chili sin carne met guacamole",
+    "approved": true,
+    "categories": [
+      "diner"
+    ],
+    "portions": 2,
+    "multiDay": false,
+    "preparationTime": 25,
+    "diet": [
+      "vegan"
+    ],
+    "programs": [
+      "Keer Diabetes2 Om"
+    ],
+    "ingredients": [
+      {
+        "raw": "1 ui",
+        "amount": 1,
+        "unit": "",
+        "name": "uien",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "1 teentje knoflook",
+        "amount": 1,
+        "unit": "teen",
+        "name": "knoflook",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "1 winter wortel",
+        "amount": 1,
+        "unit": "",
+        "name": "winterwortel",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "1 courgette",
+        "amount": 1,
+        "unit": "",
+        "name": "courgette",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "1 paprika",
+        "amount": 1,
+        "unit": "",
+        "name": "paprika",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "scheut extra vierge olijfolie",
+        "amount": 15,
+        "unit": "ml",
+        "name": "extra vierge olijfolie",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "1 tl chilipoeder/ chilivlokken",
+        "amount": 1,
+        "unit": "tl",
+        "name": "chilipoeder",
+        "optional": false,
+        "category": "Kruiden en smaakmakers",
+        "alternatives": [
+          {
+            "raw": "1 tl chilivlokken",
+            "amount": 1,
+            "unit": "tl",
+            "name": "chilivlokken",
+            "optional": false,
+            "category": "Kruiden en smaakmakers"
+          }
+        ]
+      },
+      {
+        "raw": "1/2 tl komijn",
+        "amount": 0.5,
+        "unit": "tl",
+        "name": "komijn",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "1/2 tl oregano",
+        "amount": 0.5,
+        "unit": "tl",
+        "name": "oregano",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "snufje cayennepeper",
+        "amount": null,
+        "unit": "",
+        "name": "cayennepeper",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "1 blik tomatenblokjes (à 400 gram)",
+        "amount": 1,
+        "unit": "blik",
+        "name": "tomatenblokjes",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "1 avocado",
+        "amount": 1,
+        "unit": "",
+        "name": "avocado",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "1 tomaat",
+        "amount": 1,
+        "unit": "",
+        "name": "tomaat",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "½ rode ui",
+        "amount": 0.5,
+        "unit": "",
+        "name": "rode ui",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "sap van ½ limoen",
+        "amount": 0.5,
+        "unit": "",
+        "name": "limoen",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "175 gram pulled oats",
+        "amount": 175,
+        "unit": "gram",
+        "name": "pulled oats",
+        "optional": false,
+        "category": "Vlees, vis en vleesvervangers"
+      },
+      {
+        "raw": "peper en (jozo)zout",
+        "amount": null,
+        "unit": "",
+        "name": "peper en zout",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "optioneel: 2 el crème fraîche of volle yoghurt",
+        "amount": 30,
+        "unit": "ml",
+        "name": "crème fraîche",
+        "optional": true,
+        "category": "Zuivel en eieren",
+        "alternatives": [
+          {
+            "raw": "2 el volle yoghurt",
+            "amount": 30,
+            "unit": "ml",
+            "name": "volle yoghurt",
+            "optional": true,
+            "category": "Zuivel en eieren"
+          }
+        ]
+      },
+      {
+        "raw": "optioneel: verse koriander",
+        "amount": 15,
+        "unit": "gram",
+        "name": "verse koriander",
+        "optional": true,
+        "category": "Kruiden en smaakmakers"
+      }
+    ],
+    "equipment": [
+      "pan"
+    ],
+    "method": "Snipper de ui en knoflook. Schil de wortel en snijd hem in kleine stukjes. Snijd de courgette en paprika in blokjes. Verwarm een pan op middelhoog vuur met wat olijfolie. Bak hierin de knoflook, ui, wortel en kruiden 8 minuten. Voeg de courgette en paprika toe en bak 2 minuten mee. Voeg ook de tomatenblokjes toe met een snufje (jozo)zout en roer goed door. Zet het vuur laag en laat het geheel sudderen tot het zacht is (10 tot 15 minuten). Maak ondertussen de guacamole. Verwijder de zaadlijsten uit de tomaat en snijd deze in blokjes. Snijd de halve rode ui fijn. Snijd de avocado doormidden en verwijder de pit en schil. Prak het vruchtvlees fijn met een vork. Meng alles en breng op smaak met het sap van een halve limoen en (jozo)zout. Roer de pulled oats door de chili sin carne. Breng op smaak met peper en (jozo)zout. Serveer met de guacamole.",
+    "notes": [
+      "Tip: lekker met verse koriander en een beetje crème fraîche of yoghurt."
+    ],
+    "source": {
+      "name": "Voeding Leeft",
+      "url": "https://voedingleeft.nl/"
+    }
+  },
+  {
+    "id": "courgetti-met-gehaktballetjes-en-groentesaus",
+    "title": "Courgetti met gehaktballetjes en groentesaus",
+    "approved": true,
+    "categories": [
+      "diner"
+    ],
+    "portions": 2,
+    "multiDay": false,
+    "preparationTime": 30,
+    "diet": [
+      "vlees"
+    ],
+    "programs": [
+      "Keer Diabetes2 Om"
+    ],
+    "ingredients": [
+      {
+        "raw": "30 gram Parmezaanse kaas (of Pecorino kaas)",
+        "amount": 30,
+        "unit": "gram",
+        "name": "Parmezaanse kaas",
+        "optional": false,
+        "category": "Zuivel en eieren",
+        "alternatives": [
+          {
+            "raw": "30 gram Pecorino kaas",
+            "amount": 30,
+            "unit": "gram",
+            "name": "Pecorino",
+            "optional": false,
+            "category": "Zuivel en eieren"
+          }
+        ]
+      },
+      {
+        "raw": "3 takjes peterselie",
+        "amount": 3,
+        "unit": "gram",
+        "name": "peterselie",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "1 ei",
+        "amount": 1,
+        "unit": "",
+        "name": "eieren",
+        "optional": false,
+        "category": "Zuivel en eieren"
+      },
+      {
+        "raw": "peper en (jozo)zout",
+        "amount": null,
+        "unit": "",
+        "name": "peper en zout",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "250 gram half-om-half gehakt",
+        "amount": 250,
+        "unit": "gram",
+        "name": "half-om-half gehakt",
+        "optional": false,
+        "category": "Vlees, vis en vleesvervangers"
+      },
+      {
+        "raw": "1 ui",
+        "amount": 1,
+        "unit": "",
+        "name": "uien",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "2 wortels",
+        "amount": 2,
+        "unit": "",
+        "name": "wortel",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "4 stengels bleekselderij",
+        "amount": 4,
+        "unit": "stengels",
+        "name": "bleekselderij",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "2 teentjes knoflook",
+        "amount": 2,
+        "unit": "teen",
+        "name": "knoflook",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "scheut extra vierge olijfolie",
+        "amount": 15,
+        "unit": "ml",
+        "name": "extra vierge olijfolie",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "1 blik tomatenblokjes (à 400 gram)",
+        "amount": 1,
+        "unit": "blik",
+        "name": "tomatenblokjes",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "400 gram courgettespaghetti (of 2 kleine courgettes)",
+        "amount": 400,
+        "unit": "gram",
+        "name": "courgetti",
+        "optional": false,
+        "category": "Groente en fruit",
+        "alternatives": [
+          {
+            "raw": "2 kleine courgettes",
+            "amount": 2,
+            "unit": "",
+            "name": "courgette",
+            "optional": false,
+            "category": "Groente en fruit"
+          }
+        ]
+      }
+    ],
+    "equipment": [
+      "rasp",
+      "hapjespan",
+      "wok of koekenpan"
+    ],
+    "method": "Rasp de Parmezaanse kaas fijn. Haal de blaadjes van de peterselie en hak ze fijn. Meng de kaas, het ei, de peterselie, peper en (jozo)zout heel goed door elkaar. Verdeel het kaas-eimengsel over een schaal en voeg het gehakt toe. Kneed alles goed door elkaar en maak balletjes van ongeveer dezelfde grootte. Snijd de ui, wortels en bleekselderij heel fijn en hak ook de knoflook fijn. Verwarm de olijfolie in de pan en bak de balletjes aan alle kanten bruin. Haal ze uit de pan en bak in hetzelfde vet de ui, bleekselderij en wortel 10 minuten. Voeg vervolgens de knoflook toe en bak nog 2 minuten mee. Voeg tot slot de tomatenblokjes, peper en (jozo)zout toe en roer door elkaar. Doe de balletjes bij de saus in de pan, roer ze er voorzichtig doorheen en laat ze nog 20 minuten op een laag vuur gaar worden. Wok op een andere pit de courgettespaghetti kort in wat olijfolie. Serveer de gehaktballetjes met groentesaus en courgettespaghetti.",
+    "notes": [
+      "Tip: gebruik een ijsschep om makkelijk balletjes van dezelfde grootte te maken."
+    ],
+    "source": {
+      "name": "Voeding Leeft",
+      "url": "https://voedingleeft.nl/"
+    }
+  },
+  {
+    "id": "erwtensoep",
+    "title": "Erwtensoep",
+    "approved": true,
+    "categories": [
+      "lunch"
+    ],
+    "portions": 6,
+    "multiDay": true,
+    "days": 3,
+    "preparationTime": 90,
+    "diet": [
+      "vlees"
+    ],
+    "programs": [
+      "Keer Diabetes2 Om"
+    ],
+    "ingredients": [
+      {
+        "raw": "500 gram knolselderij",
+        "amount": 500,
+        "unit": "gram",
+        "name": "knolselderij",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "1 kleine ui",
+        "amount": 1,
+        "unit": "",
+        "name": "uien",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "175 gram broccoli",
+        "amount": 175,
+        "unit": "gram",
+        "name": "broccoli",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "1 grote prei of 2 kleine",
+        "amount": 1,
+        "unit": "",
+        "name": "prei",
+        "optional": false,
+        "category": "Groente en fruit",
+        "alternatives": [
+          {
+            "raw": "2 kleine preien",
+            "amount": 2,
+            "unit": "",
+            "name": "prei",
+            "optional": false,
+            "category": "Groente en fruit"
+          }
+        ]
+      },
+      {
+        "raw": "1 courgette",
+        "amount": 1,
+        "unit": "",
+        "name": "courgette",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "1 liter water",
+        "amount": 1000,
+        "unit": "ml",
+        "name": "water",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "2 groentebouillonblokjes",
+        "amount": 2,
+        "unit": "",
+        "name": "groentebouillonblokje",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "scheutje extra vierge olijfolie",
+        "amount": 15,
+        "unit": "ml",
+        "name": "extra vierge olijfolie",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "3 teentjes knoflook",
+        "amount": 3,
+        "unit": "teen",
+        "name": "knoflook",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "2 laurierblaadjes",
+        "amount": 2,
+        "unit": "",
+        "name": "laurierblad",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "300 gram schouderkarbonade",
+        "amount": 300,
+        "unit": "gram",
+        "name": "schouderkarbonade",
+        "optional": false,
+        "category": "Vlees, vis en vleesvervangers"
+      },
+      {
+        "raw": "beetje kelp (verpulverde zeewier-/nori-/sushivellen)",
+        "amount": null,
+        "unit": "",
+        "name": "kelp",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "zout en peper",
+        "amount": null,
+        "unit": "",
+        "name": "peper en zout",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "12 lijnzaadcrackers (2 per portie)",
+        "amount": 12,
+        "unit": "",
+        "name": "lijnzaadcracker",
+        "optional": false,
+        "category": "Houdbare producten",
+        "componentId": "lijnzaadcrackers"
+      },
+      {
+        "raw": "180 gram boerenkaas (30 gram per portie)",
+        "amount": 180,
+        "unit": "gram",
+        "name": "boerenkaas",
+        "optional": false,
+        "category": "Zuivel en eieren"
+      }
+    ],
+    "equipment": [
+      "grote soeppan",
+      "koekenpan",
+      "staafmixer"
+    ],
+    "method": "Snijd de knolselderij, ui, broccoli, prei en courgette in kleine blokjes. Doe de knolselderij, prei, broccoli en courgette in een grote kom en de uienblokjes in een apart kommetje. Vul een grote soeppan met 1 liter water. Voeg de bouillonblokjes toe en laat ze oplossen in het water. Voeg vervolgens de groente uit de grote kom toe en breng aan de kook. Vet ondertussen een kleine koekenpan in met een beetje olijfolie. Bak hierin de ui en geperste knoflook kort aan en voeg dit vervolgens ook toe aan de soeppan. Voeg als laatste de laurierblaadjes toe. Kook de groente beetgaar (ongeveer 10 tot 15 minuten). Verwijder dan de laurierblaadjes en pureer de soep met een staafmixer. Voeg de laurierblaadjes weer toe en doe de hele schouderkarbonade in de soep. Laat dit een uur pruttelen op een laag vuur. Haal na een uur de schouderkarbonade uit de soep, verwijder het bot en snijd het vlees in blokjes. Voeg de stukjes schouderkarbonade toe aan de erwtensoep. Haal de laurierblaadjes weer uit de soep en laat de soep naar wens nog doorpruttelen. Breng de soep op smaak met een beetje kelp, zout en peper. Serveer elke portie met 2 lijnzaadcrackers met 30 gram boerenkaas. Bewaar de rest van de soep in de koelkast.",
+    "notes": [
+      "Let op: slik je schildkliermedicatie? Overleg dan met je arts of je extra jodium door middel van kelp kunt gebruiken."
+    ],
+    "source": {
+      "name": "Voeding Leeft",
+      "url": "https://voedingleeft.nl/"
+    }
+  },
+  {
+    "id": "gevulde-flespompoen",
+    "title": "Gevulde flespompoen",
+    "approved": true,
+    "categories": [
+      "diner"
+    ],
+    "portions": 2,
+    "multiDay": false,
+    "preparationTime": 15,
+    "ovenTime": 65,
+    "diet": [
+      "vlees"
+    ],
+    "programs": [
+      "Keer Diabetes2 Om"
+    ],
+    "ingredients": [
+      {
+        "raw": "1 flespompoen",
+        "amount": 1,
+        "unit": "",
+        "name": "flespompoen",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "4 el extra vierge olijfolie",
+        "amount": 60,
+        "unit": "ml",
+        "name": "extra vierge olijfolie",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "1 ui",
+        "amount": 1,
+        "unit": "",
+        "name": "uien",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "250 gram (kastanje)champignons",
+        "amount": 250,
+        "unit": "gram",
+        "name": "champignons",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "75 gram feta",
+        "amount": 75,
+        "unit": "gram",
+        "name": "feta",
+        "optional": false,
+        "category": "Zuivel en eieren"
+      },
+      {
+        "raw": "250 gram rundergehakt",
+        "amount": 250,
+        "unit": "gram",
+        "name": "rundergehakt",
+        "optional": false,
+        "category": "Vlees, vis en vleesvervangers"
+      },
+      {
+        "raw": "200 gram spinazie",
+        "amount": 200,
+        "unit": "gram",
+        "name": "spinazie",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "1/2 tl paprikapoeder",
+        "amount": 0.5,
+        "unit": "tl",
+        "name": "paprikapoeder",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "1/2 tl kurkuma",
+        "amount": 0.5,
+        "unit": "tl",
+        "name": "kurkuma",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "peper en (jozo)zout",
+        "amount": null,
+        "unit": "",
+        "name": "peper en zout",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      }
+    ],
+    "equipment": [
+      "ovenschaal",
+      "koekenpan"
+    ],
+    "method": "Verwarm de oven voor op 200 graden. Snijd de bovenkant van de pompoen eraf, halveer de pompoen, verwijder de draden en pitten en hol hem uit. Leg de pompoen in een ovenschaal en besprenkel met 2 el olijfolie. Doe de pompoen 45 minuten in de oven. Snipper ondertussen de ui, snijd de champignons in plakjes en snijd de feta en het uitgeholde pompoenvlees in blokjes. Verwarm 2 el olijfolie in een pan en bak de ui totdat deze glazig is. Voeg het gehakt toe en bak totdat het bruin is. Voeg vervolgens de pompoenblokjes, spinazie, champignons en kruiden toe en bak totdat de spinazie helemaal geslonken is. Breng op smaak met peper en (jozo)zout. Haal na 45 minuten de pompoen uit de oven en vul hem met het gehaktmengsel en de feta. Bak de gevulde pompoen nog 20 minuten in de oven.",
+    "source": {
+      "name": "Voeding Leeft",
+      "url": "https://voedingleeft.nl/"
+    }
+  },
+  {
+    "id": "kippensoep-met-boerenkoolsalade",
+    "title": "Kippensoep met boerenkoolsalade",
+    "approved": true,
+    "categories": [
+      "lunch"
+    ],
+    "portions": 6,
+    "multiDay": true,
+    "days": 3,
+    "preparationTime": 35,
+    "diet": [
+      "vlees"
+    ],
+    "programs": [
+      "Keer Diabetes2 Om"
+    ],
+    "ingredients": [
+      {
+        "raw": "3 × 300 gram (gesneden) boerenkool",
+        "amount": 900,
+        "unit": "gram",
+        "name": "boerenkool",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "3 × 1 el plus 1 el extra vierge olijfolie",
+        "amount": 60,
+        "unit": "ml",
+        "name": "extra vierge olijfolie",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "3 × 1 el citroensap",
+        "amount": 45,
+        "unit": "ml",
+        "name": "citroensap",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "snufje peper en (jozo)zout",
+        "amount": null,
+        "unit": "",
+        "name": "peper en zout",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "1 ui",
+        "amount": 1,
+        "unit": "",
+        "name": "uien",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "2 blokjes kippenbouillon",
+        "amount": 2,
+        "unit": "",
+        "name": "kippenbouillonblokje",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "900 ml water",
+        "amount": 900,
+        "unit": "ml",
+        "name": "water",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "300 gram kipfilet",
+        "amount": 300,
+        "unit": "gram",
+        "name": "kipfilet",
+        "optional": false,
+        "category": "Vlees, vis en vleesvervangers"
+      },
+      {
+        "raw": "600 gram fijne soepgroente",
+        "amount": 600,
+        "unit": "gram",
+        "name": "soepgroenten",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "bosje verse peterselie",
+        "amount": 15,
+        "unit": "gram",
+        "name": "peterselie",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "3 × 1 paprika",
+        "amount": 3,
+        "unit": "",
+        "name": "paprika",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "3 × 1 handje walnoten",
+        "amount": 75,
+        "unit": "gram",
+        "name": "walnoten",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "3 × 1 handje zonnebloempitten",
+        "amount": 75,
+        "unit": "gram",
+        "name": "zonnebloempitten",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "3 × 40 gram Parmezaanse kaas",
+        "amount": 120,
+        "unit": "gram",
+        "name": "Parmezaanse kaas",
+        "optional": false,
+        "category": "Zuivel en eieren"
+      }
+    ],
+    "equipment": [
+      "soeppan",
+      "rasp"
+    ],
+    "method": "Maak de soep op de eerste dag. Snijd de ui fijn. Verwarm een pan met 1 el olijfolie en bak hierin de ui glazig. Voeg de bouillonblokjes en het water toe en breng aan de kook. Voeg vervolgens ook de kipfilet toe. Haal deze na 10 minuten koken uit de bouillon. Voeg de soepgroenten toe en laat de soep verder pruttelen. Pluk ondertussen de kipfilet los met twee vorken. Snijd de peterselie fijn. Voeg de kip en de helft van de peterselie toe aan de soep en kook nog een paar minuten door. Bewaar de rest van de soep en de peterselie in de koelkast. Maak de boerenkoolsalade elke dag vers voor 2 personen. Besprenkel 300 gram boerenkool met 1 el olijfolie, 1 el citroensap, peper en (jozo)zout. Laat dit intrekken terwijl je de soep maakt of opwarmt. Snijd 1 paprika en een handje walnoten in stukjes en rasp 40 gram Parmezaanse kaas. Meng de boerenkool met de paprika, walnoten, een handje zonnebloempitten en de Parmezaanse kaas. Garneer de soep met een beetje peterselie en serveer met de boerenkoolsalade.",
+    "notes": [
+      "Tip: gebruik je hele boerenkoolbladeren in plaats van fijngesneden boerenkool? Leg ze op een bakplaat en doe ze ongeveer 20 minuten in de oven. Dan worden ze lekker knapperig."
+    ],
+    "source": {
+      "name": "Voeding Leeft",
+      "url": "https://voedingleeft.nl/"
+    }
+  },
+  {
+    "id": "knolselderij-bloemkoolsoep",
+    "title": "Knolselderij-bloemkoolsoep",
+    "approved": true,
+    "categories": [
+      "lunch"
+    ],
+    "portions": 6,
+    "multiDay": true,
+    "days": 3,
+    "preparationTime": 40,
+    "diet": [
+      "vegetarisch"
+    ],
+    "programs": [
+      "Keer Diabetes2 Om"
+    ],
+    "ingredients": [
+      {
+        "raw": "2 uien",
+        "amount": 2,
+        "unit": "",
+        "name": "uien",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "4 teentjes knoflook",
+        "amount": 4,
+        "unit": "teen",
+        "name": "knoflook",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "1 knolselderij",
+        "amount": 1,
+        "unit": "",
+        "name": "knolselderij",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "1 bloemkool",
+        "amount": 1,
+        "unit": "",
+        "name": "bloemkool",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "scheut extra vierge olijfolie",
+        "amount": 15,
+        "unit": "ml",
+        "name": "extra vierge olijfolie",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "2 tl gedroogde tijm",
+        "amount": 2,
+        "unit": "tl",
+        "name": "gedroogde tijm",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "water",
+        "amount": null,
+        "unit": "",
+        "name": "water",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "2 blokjes groentebouillon",
+        "amount": 2,
+        "unit": "",
+        "name": "groentebouillonblokje",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "1 bosje verse peterselie",
+        "amount": 15,
+        "unit": "gram",
+        "name": "peterselie",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "peper en (jozo)zout",
+        "amount": null,
+        "unit": "",
+        "name": "peper en zout",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "een beetje kelp (verpulverde zeewier-/nori-/sushivellen)",
+        "amount": null,
+        "unit": "",
+        "name": "kelp",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "2 tl nootmuskaat",
+        "amount": 2,
+        "unit": "tl",
+        "name": "nootmuskaat",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "2 tl grove mosterd",
+        "amount": 2,
+        "unit": "tl",
+        "name": "grove mosterd",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "handje geraspte Parmezaanse kaas",
+        "amount": 25,
+        "unit": "gram",
+        "name": "Parmezaanse kaas",
+        "optional": false,
+        "category": "Zuivel en eieren"
+      },
+      {
+        "raw": "12 lijnzaadcrackers (2 per portie)",
+        "amount": 12,
+        "unit": "",
+        "name": "lijnzaadcracker",
+        "optional": false,
+        "category": "Houdbare producten",
+        "componentId": "lijnzaadcrackers"
+      },
+      {
+        "raw": "180 gram boerenkaas (30 gram per portie)",
+        "amount": 180,
+        "unit": "gram",
+        "name": "boerenkaas",
+        "optional": false,
+        "category": "Zuivel en eieren"
+      }
+    ],
+    "equipment": [
+      "soeppan",
+      "staafmixer"
+    ],
+    "method": "Snijd de uien en tenen knoflook fijn. Schil de knolselderij en snijd hem in kleine blokjes. Was de bloemkool en breek hem in roosjes. Bak de ui en knoflook in een scheutje olijfolie tot de ui glazig is. Bak vervolgens ook de tijm, knolselderij en bloemkool kort mee. Vul de pan met water tot de groente net onder water staat. Breng het water aan de kook, voeg de bouillonblokjes toe en laat de soep zachtjes ongeveer 25 minuten koken. Snijd ondertussen de peterselie fijn. Breng de soep op smaak met peper en (jozo)zout en voeg ook een beetje kelp toe. Pureer de soep en roer vervolgens de nootmuskaat en mosterd erdoor. Bestrooi de soep met wat peterselie en een beetje Parmezaanse kaas. Serveer elke portie met 2 lijnzaadcrackers met 30 gram boerenkaas. Bewaar de rest van de soep in de koelkast.",
+    "notes": [
+      "Let op: slik je schildkliermedicatie? Overleg dan met je arts of je extra jodium door middel van kelp kunt gebruiken."
+    ],
+    "source": {
+      "name": "Voeding Leeft",
+      "url": "https://voedingleeft.nl/"
+    }
+  },
+  {
+    "id": "mugcake",
+    "title": "Mugcake",
+    "approved": true,
+    "categories": [
+      "ontbijt"
+    ],
+    "portions": 2,
+    "multiDay": false,
+    "preparationTime": 5,
+    "diet": [
+      "vegetarisch"
+    ],
+    "programs": [
+      "Keer Diabetes2 Om"
+    ],
+    "ingredients": [
+      {
+        "raw": "2 bananen",
+        "amount": 2,
+        "unit": "",
+        "name": "banaan",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "2 eieren",
+        "amount": 2,
+        "unit": "",
+        "name": "eieren",
+        "optional": false,
+        "category": "Zuivel en eieren"
+      },
+      {
+        "raw": "4-6 el havermout",
+        "amount": 50,
+        "unit": "gram",
+        "name": "havermout",
+        "optional": false,
+        "category": "Brood en ontbijt",
+        "flags": [
+          "starch"
+        ]
+      },
+      {
+        "raw": "2 tl bakpoeder",
+        "amount": 2,
+        "unit": "tl",
+        "name": "bakpoeder",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "2 tl kaneel of koekkruiden",
+        "amount": 2,
+        "unit": "tl",
+        "name": "kaneelpoeder",
+        "optional": false,
+        "category": "Kruiden en smaakmakers",
+        "alternatives": [
+          {
+            "raw": "2 tl koekkruiden",
+            "amount": 2,
+            "unit": "tl",
+            "name": "koekkruiden",
+            "optional": false,
+            "category": "Kruiden en smaakmakers"
+          }
+        ]
+      },
+      {
+        "raw": "6 el volle kwark",
+        "amount": 120,
+        "unit": "gram",
+        "name": "volle kwark",
+        "optional": false,
+        "category": "Zuivel en eieren"
+      },
+      {
+        "raw": "2 handjes vers rood/blauw fruit",
+        "amount": 100,
+        "unit": "gram",
+        "name": "rood/blauw fruit",
+        "optional": false,
+        "category": "Groente en fruit"
+      }
+    ],
+    "equipment": [
+      "2 mokken",
+      "magnetron"
+    ],
+    "method": "Prak in een mok één banaan en voeg één ei en de helft van de havermout, het bakpoeder en de kruiden toe. Roer goed door elkaar. Doe hetzelfde met de overige ingrediënten in een andere mok. Zet de mokken één voor één 1,5 minuut op 900 watt in de magnetron. Controleer of de mugcake gaar is (het kan zijn dat hij iets langer moet). Haal de cake uit de mok en leg hem op een bord. Voeg de kwark en het verse fruit toe.",
+    "notes": [
+      "Tip: de mugcake is het lekkerst als hij nog warm is.",
+      "Tip: geen magnetron? Verwarm de oven voor op 180 graden. Doe het beslag in een hittebestendige kom en zet hem 20 minuten in de oven."
+    ],
+    "source": {
+      "name": "Voeding Leeft",
+      "url": "https://voedingleeft.nl/"
+    }
+  },
+  {
+    "id": "pompoen-en-kip-uit-de-oven-met-sperziebonen",
+    "title": "Pompoen en kip uit de oven met sperziebonen",
+    "approved": true,
+    "categories": [
+      "diner"
+    ],
+    "portions": 2,
+    "multiDay": false,
+    "preparationTime": 20,
+    "ovenTime": 45,
+    "diet": [
+      "vlees"
+    ],
+    "programs": [
+      "Keer Diabetes2 Om"
+    ],
+    "ingredients": [
+      {
+        "raw": "1/2 citroen",
+        "amount": 0.5,
+        "unit": "",
+        "name": "citroen",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "1 teentje knoflook",
+        "amount": 1,
+        "unit": "teen",
+        "name": "knoflook",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "2 el extra vierge olijfolie",
+        "amount": 30,
+        "unit": "ml",
+        "name": "extra vierge olijfolie",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "peper en (jozo)zout",
+        "amount": null,
+        "unit": "",
+        "name": "peper en zout",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "1/2 flespompoen (of 500 gram pompoenblokjes)",
+        "amount": 0.5,
+        "unit": "",
+        "name": "flespompoen",
+        "optional": false,
+        "category": "Groente en fruit",
+        "alternatives": [
+          {
+            "raw": "500 gram pompoenblokjes",
+            "amount": 500,
+            "unit": "gram",
+            "name": "pompoenblokjes",
+            "optional": false,
+            "category": "Groente en fruit"
+          }
+        ]
+      },
+      {
+        "raw": "4 kip(dij)filets",
+        "amount": 400,
+        "unit": "gram",
+        "name": "kippendijfilet",
+        "optional": false,
+        "category": "Vlees, vis en vleesvervangers",
+        "alternatives": [
+          {
+            "raw": "kipfilet",
+            "amount": 400,
+            "unit": "gram",
+            "name": "kipfilet",
+            "optional": false,
+            "category": "Vlees, vis en vleesvervangers"
+          }
+        ]
+      },
+      {
+        "raw": "200 gram sperziebonen",
+        "amount": 200,
+        "unit": "gram",
+        "name": "sperziebonen",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "100 gram geitenkaas",
+        "amount": 100,
+        "unit": "gram",
+        "name": "geitenkaas",
+        "optional": false,
+        "category": "Zuivel en eieren"
+      },
+      {
+        "raw": "paar takjes rozemarijn",
+        "amount": 3,
+        "unit": "gram",
+        "name": "verse rozemarijn",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      }
+    ],
+    "equipment": [
+      "ovenschaal"
+    ],
+    "method": "Verwarm de oven voor op 200 graden. Snijd ongeveer 3 plakjes van de citroen af en knijp de rest uit. Pers de knoflook fijn. Meng 1 eetlepel citroensap met de olie, de geperste knoflook en wat peper en (jozo)zout. Was de pompoen, snijd hem in tweeën en leg een helft weg. Haal de pitten eruit en snijd de pompoen in gelijke stukken van ongeveer 4 cm (de schil kun je laten zitten; die wordt zacht in de oven). Snijd de kip in grove stukken en leg ze in een ovenschaal. Voeg de stukken pompoen en de sperziebonen toe aan de ovenschaal (zorg dat de kip onderop ligt), verkruimel de geitenkaas erboven en schenk de dressing eroverheen. Leg er vervolgens wat takjes rozemarijn en de plakjes citroen op. Zet de ovenschaal 45 minuten in de voorverwarmde oven. Houd het tussendoor goed in de gaten. Serveer de ovenschotel.",
+    "source": {
+      "name": "Voeding Leeft",
+      "url": "https://voedingleeft.nl/"
+    }
+  },
+  {
+    "id": "pompoencake",
+    "title": "Pompoencake",
+    "approved": true,
+    "categories": [
+      "ontbijt"
+    ],
+    "portions": 6,
+    "multiDay": true,
+    "days": 3,
+    "preparationTime": 25,
+    "ovenTime": 40,
+    "diet": [
+      "vegetarisch"
+    ],
+    "programs": [
+      "Keer Diabetes2 Om"
+    ],
+    "ingredients": [
+      {
+        "raw": "1/2 kleine pompoen (of 500 gram pompoenblokjes)",
+        "amount": 0.5,
+        "unit": "",
+        "name": "pompoen",
+        "optional": false,
+        "category": "Groente en fruit",
+        "alternatives": [
+          {
+            "raw": "500 gram pompoenblokjes",
+            "amount": 500,
+            "unit": "gram",
+            "name": "pompoenblokjes",
+            "optional": false,
+            "category": "Groente en fruit"
+          }
+        ]
+      },
+      {
+        "raw": "1 appel",
+        "amount": 1,
+        "unit": "",
+        "name": "appel",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "200 ml water",
+        "amount": 200,
+        "unit": "ml",
+        "name": "water",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "1 el extra vierge olijfolie",
+        "amount": 15,
+        "unit": "ml",
+        "name": "extra vierge olijfolie",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "1 handje walnoten (à 25 gram)",
+        "amount": 25,
+        "unit": "gram",
+        "name": "walnoten",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "300 gram amandelmeel",
+        "amount": 300,
+        "unit": "gram",
+        "name": "amandelmeel",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "1 tl bakpoeder",
+        "amount": 1,
+        "unit": "tl",
+        "name": "bakpoeder",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "snufje (jozo)zout",
+        "amount": null,
+        "unit": "",
+        "name": "zout",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "2 eieren",
+        "amount": 2,
+        "unit": "",
+        "name": "eieren",
+        "optional": false,
+        "category": "Zuivel en eieren"
+      },
+      {
+        "raw": "3 × 75 gram verse geitenkaas",
+        "amount": 225,
+        "unit": "gram",
+        "name": "geitenkaas (zacht)",
+        "optional": false,
+        "category": "Zuivel en eieren"
+      },
+      {
+        "raw": "3 × 2 handjes gemengde ongebrande en ongezouten noten",
+        "amount": 150,
+        "unit": "gram",
+        "name": "ongebrande en ongezouten noten",
+        "optional": false,
+        "category": "Houdbare producten"
+      }
+    ],
+    "equipment": [
+      "pan",
+      "staafmixer",
+      "cakeblik",
+      "bakpapier"
+    ],
+    "method": "Verwarm de oven voor op 180 graden. Halveer de pompoen, haal de pitten eruit en snijd hem in stukken (inclusief de schil). Snijd de appel in stukjes. Kook de stukjes pompoen en appel in 200 ml water ongeveer 15 minuten tot de pompoen zacht is. Pureer het geheel (inclusief het vocht dat over is) met de staafmixer tot een glad beslag. Snijd ondertussen de walnoten in kleine stukjes. Meng de olijfolie, het amandelmeel, het bakpoeder, een snufje zout en de 2 eieren. Roer de pompoenpuree door het meelmengsel en voeg de walnoten toe. Let op: het beslag blijft erg smeuïg. Bekleed een cakeblik met bakpapier, schep het beslag erin en zet het 40 minuten in de oven. De cake geeft 12 plakjes. Eet per persoon 2 plakjes cake met 35 tot 40 gram verse geitenkaas en een handje noten. Bewaar de rest van de cake afgedekt in de koelkast.",
+    "notes": [
+      "Tip: ook lekker met een beetje kaneel of nootmuskaat door het beslag.",
+      "Tip: besmeer de cake met een beetje roomkaas en speculaaskruiden.",
+      "Tip: vries losse plakjes pompoencake in om ze langer te bewaren."
+    ],
+    "advanceNotice": "Bak de cake de dag ervoor.",
+    "source": {
+      "name": "Voeding Leeft",
+      "url": "https://voedingleeft.nl/"
+    }
+  },
+  {
+    "id": "romige-spruitjessoep",
+    "title": "Romige spruitjessoep",
+    "approved": true,
+    "categories": [
+      "lunch"
+    ],
+    "portions": 6,
+    "multiDay": true,
+    "days": 3,
+    "preparationTime": 25,
+    "diet": [
+      "vegetarisch"
+    ],
+    "programs": [
+      "Keer Diabetes2 Om"
+    ],
+    "ingredients": [
+      {
+        "raw": "1 ui",
+        "amount": 1,
+        "unit": "",
+        "name": "uien",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "2 teentjes knoflook",
+        "amount": 2,
+        "unit": "teen",
+        "name": "knoflook",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "scheutje extra vierge olijfolie",
+        "amount": 15,
+        "unit": "ml",
+        "name": "extra vierge olijfolie",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "1,5 kilo spruitjes",
+        "amount": 1500,
+        "unit": "gram",
+        "name": "spruitjes",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "1,5 liter water",
+        "amount": 1500,
+        "unit": "ml",
+        "name": "water",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "3 blokjes groentebouillon",
+        "amount": 3,
+        "unit": "",
+        "name": "groentebouillonblokje",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "1 flinke el mosterd",
+        "amount": 3,
+        "unit": "tl",
+        "name": "mosterd",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "beetje kelp (verpulverde zeewier-/nori-/sushivellen)",
+        "amount": null,
+        "unit": "",
+        "name": "kelp",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "200 gram crème fraîche of slagroom",
+        "amount": 200,
+        "unit": "gram",
+        "name": "crème fraîche",
+        "optional": false,
+        "category": "Zuivel en eieren",
+        "alternatives": [
+          {
+            "raw": "200 ml slagroom",
+            "amount": 200,
+            "unit": "ml",
+            "name": "slagroom",
+            "optional": false,
+            "category": "Zuivel en eieren"
+          }
+        ]
+      },
+      {
+        "raw": "peper en (jozo)zout",
+        "amount": null,
+        "unit": "",
+        "name": "peper en zout",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "optioneel: 4 stengels bosui",
+        "amount": 4,
+        "unit": "",
+        "name": "lenteui",
+        "optional": true,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "optioneel: 125 gram spekblokjes",
+        "amount": 125,
+        "unit": "gram",
+        "name": "spekblokjes",
+        "optional": true,
+        "category": "Vlees, vis en vleesvervangers"
+      },
+      {
+        "raw": "12 lijnzaadcrackers (2 per portie)",
+        "amount": 12,
+        "unit": "",
+        "name": "lijnzaadcracker",
+        "optional": false,
+        "category": "Houdbare producten",
+        "componentId": "lijnzaadcrackers"
+      },
+      {
+        "raw": "180 gram boerenkaas (30 gram per portie)",
+        "amount": 180,
+        "unit": "gram",
+        "name": "boerenkaas",
+        "optional": false,
+        "category": "Zuivel en eieren"
+      }
+    ],
+    "equipment": [
+      "soeppan met deksel",
+      "staafmixer"
+    ],
+    "method": "Pel en snipper de ui en pers de knoflook fijn. Verwarm een scheutje olijfolie in een soeppan en bak hierin de ui en knoflook kort glazig. Maak de spruitjes schoon en bak ze kort mee met de ui en knoflook. Voeg het water toe en verkruimel de bouillonblokjes erboven. Breng aan de kook en laat de soep circa 15 tot 20 minuten zachtjes koken met de deksel op de pan, tot de spruitjes gaar zijn. Voeg de mosterd en een beetje kelp toe aan de soep en pureer het geheel. Voeg de crème fraîche of slagroom toe, roer nog eens goed door en breng op smaak met peper en (jozo)zout. Bak eventueel de spekblokjes uit en snijd de bosui in ringetjes; strooi ze over de soep. Serveer elke portie met 2 lijnzaadcrackers met 30 gram boerenkaas. Bewaar de rest van de soep in de koelkast.",
+    "notes": [
+      "Let op: slik je schildkliermedicatie? Overleg dan met je arts of je extra jodium door middel van kelp kunt gebruiken."
+    ],
+    "source": {
+      "name": "Voeding Leeft",
+      "url": "https://voedingleeft.nl/"
+    }
+  },
+  {
+    "id": "stamppot-met-boerenkool-en-knolselderij",
+    "title": "Stamppot met boerenkool en knolselderij",
+    "approved": true,
+    "categories": [
+      "diner"
+    ],
+    "portions": 2,
+    "multiDay": false,
+    "preparationTime": 30,
+    "diet": [
+      "vlees"
+    ],
+    "programs": [
+      "Keer Diabetes2 Om"
+    ],
+    "ingredients": [
+      {
+        "raw": "1 knolselderij",
+        "amount": 1,
+        "unit": "",
+        "name": "knolselderij",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "400 gram (voorgesneden) boerenkool",
+        "amount": 400,
+        "unit": "gram",
+        "name": "boerenkool",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "1 ui",
+        "amount": 1,
+        "unit": "",
+        "name": "uien",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "2 el extra vierge olijfolie",
+        "amount": 30,
+        "unit": "ml",
+        "name": "extra vierge olijfolie",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "150 gram speklap",
+        "amount": 150,
+        "unit": "gram",
+        "name": "speklap",
+        "optional": false,
+        "category": "Vlees, vis en vleesvervangers"
+      },
+      {
+        "raw": "1 el mosterd",
+        "amount": 3,
+        "unit": "tl",
+        "name": "mosterd",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "1 el roomboter",
+        "amount": 15,
+        "unit": "gram",
+        "name": "roomboter",
+        "optional": false,
+        "category": "Zuivel en eieren"
+      },
+      {
+        "raw": "(jozo)zout en peper",
+        "amount": null,
+        "unit": "",
+        "name": "peper en zout",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      }
+    ],
+    "equipment": [
+      "grote pan",
+      "koekenpan",
+      "staafmixer of pureestamper"
+    ],
+    "method": "Breng een grote pan met water aan de kook. Schil de knolselderij en snijd hem in kleine blokjes. Doe de knolselderij samen met de boerenkool in de pan en kook 20 minuten. Snipper ondertussen de ui en bak hem in 1 el olijfolie totdat de ui glazig is. Doe de uitjes als ze klaar zijn in een bakje. Bak vervolgens in dezelfde pan met de rest van de olijfolie de speklap uit. Giet de knolselderij en boerenkool af en voeg de ui toe. Pureer alles tot een geheel en voeg vervolgens de mosterd, roomboter, (jozo)zout en peper toe en roer alles goed door. Serveer samen met de speklap.",
+    "notes": [
+      "Tip: ook lekker met puree van pompoen."
+    ],
+    "source": {
+      "name": "Voeding Leeft",
+      "url": "https://voedingleeft.nl/"
+    }
+  },
+  {
+    "id": "gevulde-paprika-met-noten",
+    "title": "Gevulde paprika met noten",
+    "approved": true,
+    "categories": [
+      "diner"
+    ],
+    "portions": 2,
+    "multiDay": false,
+    "preparationTime": 20,
+    "ovenTime": 30,
+    "diet": [
+      "vegetarisch"
+    ],
+    "programs": [
+      "Keer Diabetes2 Om"
+    ],
+    "ingredients": [
+      {
+        "raw": "2 (rode) paprika's",
+        "amount": 2,
+        "unit": "",
+        "name": "rode paprika",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "100 gram ongebrande en ongezouten noten",
+        "amount": 100,
+        "unit": "gram",
+        "name": "ongebrande en ongezouten noten",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "1 grote ui",
+        "amount": 1,
+        "unit": "",
+        "name": "uien",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "250 gram champignons",
+        "amount": 250,
+        "unit": "gram",
+        "name": "champignons",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "1 teentje knoflook",
+        "amount": 1,
+        "unit": "teen",
+        "name": "knoflook",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "75 gram geraspte kaas",
+        "amount": 75,
+        "unit": "gram",
+        "name": "geraspte kaas",
+        "optional": false,
+        "category": "Zuivel en eieren"
+      },
+      {
+        "raw": "1 tl Italiaanse kruiden",
+        "amount": 1,
+        "unit": "tl",
+        "name": "Italiaanse kruiden",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "1 ei",
+        "amount": 1,
+        "unit": "",
+        "name": "eieren",
+        "optional": false,
+        "category": "Zuivel en eieren"
+      },
+      {
+        "raw": "peper en (jozo)zout",
+        "amount": null,
+        "unit": "",
+        "name": "peper en zout",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "scheutje extra vierge olijfolie",
+        "amount": 15,
+        "unit": "ml",
+        "name": "extra vierge olijfolie",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "2 flinke handen gemengde sla",
+        "amount": 75,
+        "unit": "gram",
+        "name": "gemengde sla",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "1/2 komkommer",
+        "amount": 0.5,
+        "unit": "",
+        "name": "komkommer",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "10 cherrytomaatjes",
+        "amount": 10,
+        "unit": "",
+        "name": "cherrytomaten",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "2 el pitten en zaden naar keuze (bijv. pompoen-/pijnboompitten of sesamzaad)",
+        "amount": 20,
+        "unit": "gram",
+        "name": "pitten en zaden",
+        "optional": false,
+        "category": "Houdbare producten"
+      }
+    ],
+    "equipment": [
+      "ovenschaal"
+    ],
+    "method": "Verwarm de oven voor op 180 graden. Snijd de paprika's doormidden en verwijder de zaadlijsten. Hak de noten fijn, snipper de ui en snijd de champignons fijn. Meng de noten, ui en champignons in een kom door elkaar. Pers de teen knoflook en meng deze samen met 50 gram van de kaas, de Italiaanse kruiden en het ei door het notenmengsel. Breng op smaak met een snufje peper en (jozo)zout. Vul de paprika's met het notenmengsel en druk een beetje aan. Vet een ovenschaal in en leg hier de paprika's in. Besprenkel met wat olijfolie en de overige kaas. Zet ze ongeveer 30 minuten in de oven en maak ondertussen de salade. Snijd de komkommer en cherrytomaatjes in stukjes en meng door de sla. Besprenkel met wat olijfolie, peper, (jozo)zout en de pitten en zaden. Controleer de paprika's in de oven. Zijn ze nog niet gaar genoeg, laat ze dan nog 5 minuten staan. Serveer de gevulde paprika's met de salade.",
+    "source": {
+      "name": "Voeding Leeft",
+      "url": "https://voedingleeft.nl/"
+    }
+  },
+  {
+    "id": "vissoep-met-bloemkoolrijst",
+    "title": "Vissoep met bloemkoolrijst",
+    "approved": true,
+    "categories": [
+      "diner"
+    ],
+    "portions": 2,
+    "multiDay": false,
+    "preparationTime": 35,
+    "diet": [
+      "vis"
+    ],
+    "programs": [
+      "Keer Diabetes2 Om"
+    ],
+    "ingredients": [
+      {
+        "raw": "1 ui",
+        "amount": 1,
+        "unit": "",
+        "name": "uien",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "2 teentjes knoflook",
+        "amount": 2,
+        "unit": "teen",
+        "name": "knoflook",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "2 el extra vierge olijfolie",
+        "amount": 30,
+        "unit": "ml",
+        "name": "extra vierge olijfolie",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "1 rode paprika",
+        "amount": 1,
+        "unit": "",
+        "name": "rode paprika",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "1/2 rode peper",
+        "amount": 0.5,
+        "unit": "",
+        "name": "rode peper",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "1 blik tomatenblokjes (à 400 gram)",
+        "amount": 1,
+        "unit": "blik",
+        "name": "tomatenblokjes",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "peper en (jozo)zout",
+        "amount": null,
+        "unit": "",
+        "name": "peper en zout",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "300 ml water",
+        "amount": 300,
+        "unit": "ml",
+        "name": "water",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "1 tl citroensap",
+        "amount": 5,
+        "unit": "ml",
+        "name": "citroensap",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "150 gram (diepvries) kabeljauwfilet",
+        "amount": 150,
+        "unit": "gram",
+        "name": "kabeljauw",
+        "optional": false,
+        "category": "Vlees, vis en vleesvervangers"
+      },
+      {
+        "raw": "150 gram (diepvries) zalmfilet",
+        "amount": 150,
+        "unit": "gram",
+        "name": "zalmfilet",
+        "optional": false,
+        "category": "Vlees, vis en vleesvervangers"
+      },
+      {
+        "raw": "400 gram bloemkoolrijst",
+        "amount": 400,
+        "unit": "gram",
+        "name": "bloemkoolrijst",
+        "optional": false,
+        "category": "Groente en fruit"
+      }
+    ],
+    "equipment": [
+      "soeppan",
+      "pan"
+    ],
+    "method": "Snijd de ui in ringen en pers de knoflook fijn. Verwarm de olijfolie in een soeppan en fruit daarin de ui en de knoflook glazig. Verwijder de zaadlijsten van de rode paprika en snijd hem in stukjes. Verwijder ook de zaadlijsten van de rode peper en snijd de peper fijn. Voeg de paprika, tomatenblokjes en peper toe aan de pan en fruit 5 minuten mee. Voeg een snufje (jozo)zout en peper toe en laat het mengsel inkoken. Voeg vervolgens 300 ml water en het citroensap toe en roer alles goed door. Snijd de kabeljauwfilet en zalmfilet in stukjes. Voeg als laatste alle vis toe en laat nog circa 10 minuten koken. Wok tot slot kort de bloemkoolrijst in een pan. Serveer de soep met de bloemkoolrijst.",
+    "notes": [
+      "Tip: maak van de bloemkoolrijst een feestje door 4 bosjes fijngesneden kruiden (munt, peterselie, koriander en bieslook), wat granaatappelpitjes en verkruimelde feta toe te voegen.",
+      "Tip: visliefhebber? Gebruik dan wat minder kabeljauw en zalm en voeg in plaats daarvan gamba's, mosselen en/of zeebaars toe."
+    ],
+    "source": {
+      "name": "Voeding Leeft",
+      "url": "https://voedingleeft.nl/"
+    }
+  },
+  {
+    "id": "wortel-gembersoep",
+    "title": "Wortel-gembersoep",
+    "approved": true,
+    "categories": [
+      "lunch"
+    ],
+    "portions": 6,
+    "multiDay": true,
+    "days": 3,
+    "preparationTime": 30,
+    "diet": [
+      "vegetarisch"
+    ],
+    "programs": [
+      "Keer Diabetes2 Om"
+    ],
+    "ingredients": [
+      {
+        "raw": "1 kilo wortelen",
+        "amount": 1000,
+        "unit": "gram",
+        "name": "wortel",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "2 uien",
+        "amount": 2,
+        "unit": "",
+        "name": "uien",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "2 teentjes knoflook",
+        "amount": 2,
+        "unit": "teen",
+        "name": "knoflook",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "scheutje extra vierge olijfolie",
+        "amount": 15,
+        "unit": "ml",
+        "name": "extra vierge olijfolie",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "2 cm gember",
+        "amount": 10,
+        "unit": "gram",
+        "name": "gember",
+        "optional": false,
+        "category": "Groente en fruit"
+      },
+      {
+        "raw": "water",
+        "amount": null,
+        "unit": "",
+        "name": "water",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "1-2 groentebouillonblokjes",
+        "amount": 2,
+        "unit": "",
+        "name": "groentebouillonblokje",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "1 el sesamzaadjes",
+        "amount": 10,
+        "unit": "gram",
+        "name": "sesamzaad",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "paar takjes peterselie",
+        "amount": 3,
+        "unit": "gram",
+        "name": "peterselie",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "beetje kelp (verpulverde zeewier-/nori-/sushivellen)",
+        "amount": null,
+        "unit": "",
+        "name": "kelp",
+        "optional": false,
+        "category": "Houdbare producten"
+      },
+      {
+        "raw": "snufje peper en (jozo)zout",
+        "amount": null,
+        "unit": "",
+        "name": "peper en zout",
+        "optional": false,
+        "category": "Kruiden en smaakmakers"
+      },
+      {
+        "raw": "2 el Griekse yoghurt (10% vet)",
+        "amount": 30,
+        "unit": "gram",
+        "name": "Griekse yoghurt",
+        "optional": false,
+        "category": "Zuivel en eieren"
+      },
+      {
+        "raw": "12 lijnzaadcrackers (2 per portie)",
+        "amount": 12,
+        "unit": "",
+        "name": "lijnzaadcracker",
+        "optional": false,
+        "category": "Houdbare producten",
+        "componentId": "lijnzaadcrackers"
+      },
+      {
+        "raw": "180 gram boerenkaas (30 gram per portie)",
+        "amount": 180,
+        "unit": "gram",
+        "name": "boerenkaas",
+        "optional": false,
+        "category": "Zuivel en eieren"
+      }
+    ],
+    "equipment": [
+      "soeppan",
+      "koekenpan",
+      "staafmixer"
+    ],
+    "method": "Maak de wortels schoon en snijd ze in plakjes. Pel en snipper de uien. Pel en pers de knoflook fijn. Verwarm de olijfolie in een soeppan en fruit hierin de ui en knoflook aan. Voeg vervolgens de wortels toe en bak ze 3 minuten mee. Schil ondertussen de gember en snijd hem in stukjes. Giet water in de pan tot de groente onder water staat en voeg de gember en de bouillonblokjes toe. Breng aan de kook en kook tot de wortels gaar zijn. Rooster ondertussen de sesamzaadjes kort op laag vuur in een pan zonder olie of boter. Hak de peterselie fijn. Zijn de wortels gaar? Voeg dan een beetje kelp toe en breng op smaak met peper en eventueel (jozo)zout. Pureer de soep met een staafmixer. Serveer de soep met de Griekse yoghurt en bestrooi met sesamzaadjes en peterselie. Serveer elke portie met 2 lijnzaadcrackers met 30 gram boerenkaas. Bewaar de rest van de soep in de koelkast.",
+    "notes": [
+      "Let op: slik je schildkliermedicatie? Overleg dan met je arts of je extra jodium door middel van kelp kunt gebruiken."
+    ],
+    "source": {
+      "name": "Voeding Leeft",
+      "url": "https://voedingleeft.nl/"
+    }
   }
 ]
