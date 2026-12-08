@@ -14957,36 +14957,12 @@
     ],
     "ingredients": [
       {
-        "raw": "3 × 300 gram (gesneden) boerenkool",
-        "amount": 900,
-        "unit": "gram",
-        "name": "boerenkool",
-        "optional": false,
-        "category": "Groente en fruit"
-      },
-      {
-        "raw": "3 × 1 el plus 1 el extra vierge olijfolie",
-        "amount": 60,
+        "raw": "1 el extra vierge olijfolie",
+        "amount": 15,
         "unit": "ml",
         "name": "extra vierge olijfolie",
         "optional": false,
         "category": "Houdbare producten"
-      },
-      {
-        "raw": "3 × 1 el citroensap",
-        "amount": 45,
-        "unit": "ml",
-        "name": "citroensap",
-        "optional": false,
-        "category": "Groente en fruit"
-      },
-      {
-        "raw": "snufje peper en (jozo)zout",
-        "amount": null,
-        "unit": "",
-        "name": "peper en zout",
-        "optional": false,
-        "category": "Kruiden en smaakmakers"
       },
       {
         "raw": "1 ui",
@@ -15037,50 +15013,105 @@
         "category": "Kruiden en smaakmakers"
       },
       {
-        "raw": "3 × 1 paprika",
-        "amount": 3,
-        "unit": "",
-        "name": "paprika",
+        "raw": "6 porties boerenkoolsalade (elke dag 2 porties vers)",
+        "amount": 6,
+        "unit": "porties",
+        "name": "boerenkoolsalade",
         "optional": false,
-        "category": "Groente en fruit"
-      },
-      {
-        "raw": "3 × 1 handje walnoten",
-        "amount": 75,
-        "unit": "gram",
-        "name": "walnoten",
-        "optional": false,
-        "category": "Houdbare producten"
-      },
-      {
-        "raw": "3 × 1 handje zonnebloempitten",
-        "amount": 75,
-        "unit": "gram",
-        "name": "zonnebloempitten",
-        "optional": false,
-        "category": "Houdbare producten"
-      },
-      {
-        "raw": "3 × 40 gram Parmezaanse kaas",
-        "amount": 120,
-        "unit": "gram",
-        "name": "Parmezaanse kaas",
-        "optional": false,
-        "category": "Zuivel en eieren"
+        "category": "Groente en fruit",
+        "componentId": "boerenkoolsalade"
       }
     ],
     "equipment": [
-      "soeppan",
-      "rasp"
+      "soeppan"
     ],
-    "method": "Maak de soep op de eerste dag. Snijd de ui fijn. Verwarm een pan met 1 el olijfolie en bak hierin de ui glazig. Voeg de bouillonblokjes en het water toe en breng aan de kook. Voeg vervolgens ook de kipfilet toe. Haal deze na 10 minuten koken uit de bouillon. Voeg de soepgroenten toe en laat de soep verder pruttelen. Pluk ondertussen de kipfilet los met twee vorken. Snijd de peterselie fijn. Voeg de kip en de helft van de peterselie toe aan de soep en kook nog een paar minuten door. Bewaar de rest van de soep en de peterselie in de koelkast. Maak de boerenkoolsalade elke dag vers voor 2 personen. Besprenkel 300 gram boerenkool met 1 el olijfolie, 1 el citroensap, peper en (jozo)zout. Laat dit intrekken terwijl je de soep maakt of opwarmt. Snijd 1 paprika en een handje walnoten in stukjes en rasp 40 gram Parmezaanse kaas. Meng de boerenkool met de paprika, walnoten, een handje zonnebloempitten en de Parmezaanse kaas. Garneer de soep met een beetje peterselie en serveer met de boerenkoolsalade.",
+    "method": "Maak de soep op de eerste dag. Snijd de ui fijn. Verwarm een pan met de olijfolie en bak hierin de ui glazig. Voeg de bouillonblokjes en het water toe en breng aan de kook. Voeg vervolgens ook de kipfilet toe. Haal deze na 10 minuten koken uit de bouillon. Voeg de soepgroenten toe en laat de soep verder pruttelen. Pluk ondertussen de kipfilet los met twee vorken. Snijd de peterselie fijn. Voeg de kip en de helft van de peterselie toe aan de soep en kook nog een paar minuten door. Bewaar de rest van de soep en de peterselie in de koelkast. Garneer de soep elke dag met een beetje peterselie en serveer met een vers gemaakte boerenkoolsalade.",
     "notes": [
       "Tip: gebruik je hele boerenkoolbladeren in plaats van fijngesneden boerenkool? Leg ze op een bakplaat en doe ze ongeveer 20 minuten in de oven. Dan worden ze lekker knapperig."
     ],
     "source": {
       "name": "Voeding Leeft",
       "url": "https://voedingleeft.nl/"
-    }
+    },
+    "components": [
+      {
+        "id": "boerenkoolsalade",
+        "title": "Boerenkoolsalade",
+        "yield": 2,
+        "yieldUnit": "porties",
+        "yieldNote": "Voor 2 personen. Maak de salade elke dag vers.",
+        "ingredients": [
+          {
+            "raw": "300 gram (gesneden) boerenkool",
+            "amount": 300,
+            "unit": "gram",
+            "name": "boerenkool",
+            "optional": false,
+            "category": "Groente en fruit"
+          },
+          {
+            "raw": "1 el extra vierge olijfolie",
+            "amount": 15,
+            "unit": "ml",
+            "name": "extra vierge olijfolie",
+            "optional": false,
+            "category": "Houdbare producten"
+          },
+          {
+            "raw": "1 el citroensap",
+            "amount": 15,
+            "unit": "ml",
+            "name": "citroensap",
+            "optional": false,
+            "category": "Groente en fruit"
+          },
+          {
+            "raw": "snufje peper en (jozo)zout",
+            "amount": null,
+            "unit": "",
+            "name": "peper en zout",
+            "optional": false,
+            "category": "Kruiden en smaakmakers"
+          },
+          {
+            "raw": "1 paprika",
+            "amount": 1,
+            "unit": "",
+            "name": "paprika",
+            "optional": false,
+            "category": "Groente en fruit"
+          },
+          {
+            "raw": "1 handje walnoten",
+            "amount": 25,
+            "unit": "gram",
+            "name": "walnoten",
+            "optional": false,
+            "category": "Houdbare producten"
+          },
+          {
+            "raw": "1 handje zonnebloempitten",
+            "amount": 25,
+            "unit": "gram",
+            "name": "zonnebloempitten",
+            "optional": false,
+            "category": "Houdbare producten"
+          },
+          {
+            "raw": "40 gram Parmezaanse kaas",
+            "amount": 40,
+            "unit": "gram",
+            "name": "Parmezaanse kaas",
+            "optional": false,
+            "category": "Zuivel en eieren"
+          }
+        ],
+        "equipment": [
+          "rasp"
+        ],
+        "method": "Besprenkel de boerenkool met de olijfolie, het citroensap, peper en (jozo)zout. Laat dit intrekken terwijl je de soep maakt of opwarmt. Snijd de paprika en walnoten in stukjes en rasp de Parmezaanse kaas. Meng de boerenkool met de paprika, walnoten, zonnebloempitten en Parmezaanse kaas."
+      }
+    ]
   },
   {
     "id": "knolselderij-bloemkoolsoep",
@@ -15566,20 +15597,13 @@
         "category": "Zuivel en eieren"
       },
       {
-        "raw": "3 × 75 gram verse geitenkaas",
-        "amount": 225,
-        "unit": "gram",
-        "name": "geitenkaas (zacht)",
+        "raw": "6 porties geitenkaas en noten (elke dag 2 porties)",
+        "amount": 6,
+        "unit": "porties",
+        "name": "geitenkaas en noten",
         "optional": false,
-        "category": "Zuivel en eieren"
-      },
-      {
-        "raw": "3 × 2 handjes gemengde ongebrande en ongezouten noten",
-        "amount": 150,
-        "unit": "gram",
-        "name": "ongebrande en ongezouten noten",
-        "optional": false,
-        "category": "Houdbare producten"
+        "category": "Zuivel en eieren",
+        "componentId": "pompoencake-geitenkaas-en-noten"
       }
     ],
     "equipment": [
@@ -15588,7 +15612,7 @@
       "cakeblik",
       "bakpapier"
     ],
-    "method": "Verwarm de oven voor op 180 graden. Halveer de pompoen, haal de pitten eruit en snijd hem in stukken (inclusief de schil). Snijd de appel in stukjes. Kook de stukjes pompoen en appel in 200 ml water ongeveer 15 minuten tot de pompoen zacht is. Pureer het geheel (inclusief het vocht dat over is) met de staafmixer tot een glad beslag. Snijd ondertussen de walnoten in kleine stukjes. Meng de olijfolie, het amandelmeel, het bakpoeder, een snufje zout en de 2 eieren. Roer de pompoenpuree door het meelmengsel en voeg de walnoten toe. Let op: het beslag blijft erg smeuïg. Bekleed een cakeblik met bakpapier, schep het beslag erin en zet het 40 minuten in de oven. De cake geeft 12 plakjes. Eet per persoon 2 plakjes cake met 35 tot 40 gram verse geitenkaas en een handje noten. Bewaar de rest van de cake afgedekt in de koelkast.",
+    "method": "Verwarm de oven voor op 180 graden. Halveer de pompoen, haal de pitten eruit en snijd hem in stukken (inclusief de schil). Snijd de appel in stukjes. Kook de stukjes pompoen en appel in 200 ml water ongeveer 15 minuten tot de pompoen zacht is. Pureer het geheel (inclusief het vocht dat over is) met de staafmixer tot een glad beslag. Snijd ondertussen de walnoten in kleine stukjes. Meng de olijfolie, het amandelmeel, het bakpoeder, een snufje zout en de 2 eieren. Roer de pompoenpuree door het meelmengsel en voeg de walnoten toe. Let op: het beslag blijft erg smeuïg. Bekleed een cakeblik met bakpapier, schep het beslag erin en zet het 40 minuten in de oven. De cake geeft 12 plakjes, genoeg voor 3 ontbijten voor 2 personen. Eet per persoon 2 plakjes cake met verse geitenkaas en een handje noten. Bewaar de rest van de cake afgedekt in de koelkast.",
     "notes": [
       "Tip: ook lekker met een beetje kaneel of nootmuskaat door het beslag.",
       "Tip: besmeer de cake met een beetje roomkaas en speculaaskruiden.",
@@ -15598,7 +15622,35 @@
     "source": {
       "name": "Voeding Leeft",
       "url": "https://voedingleeft.nl/"
-    }
+    },
+    "components": [
+      {
+        "id": "pompoencake-geitenkaas-en-noten",
+        "title": "Geitenkaas en noten",
+        "yield": 2,
+        "yieldUnit": "porties",
+        "yieldNote": "Voor 2 personen, bij elk ontbijt met pompoencake.",
+        "ingredients": [
+          {
+            "raw": "75 gram geitenkaas",
+            "amount": 75,
+            "unit": "gram",
+            "name": "geitenkaas (zacht)",
+            "optional": false,
+            "category": "Zuivel en eieren"
+          },
+          {
+            "raw": "2 handjes gemengde ongebrande en ongezouten noten",
+            "amount": 50,
+            "unit": "gram",
+            "name": "ongebrande en ongezouten noten",
+            "optional": false,
+            "category": "Houdbare producten"
+          }
+        ],
+        "method": "Serveer per persoon 2 plakjes pompoencake met de helft van de verse geitenkaas en een handje noten."
+      }
+    ]
   },
   {
     "id": "romige-spruitjessoep",
