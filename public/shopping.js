@@ -259,6 +259,7 @@ export const STAPLES = new Set([
     "olijfolie", "extra vierge olijfolie", "azijn", "witte wijnazijn", "balsamicoazijn", "kruidenazijn",
     "mosterd", "sojasaus", "mayonaise", "sambal",
     "groentebouillon", "groentebouillonblokje", "bouillonblokje", "bouillon", "visbouillonblokje",
+    "kippenbouillonblokje",
     "bakpoeder",
     "cayennepeper", "chilivlokken", "chilipoeder", "chinese vijfkruidenpoeder", "italiaanse kruiden",
     "gedroogde italiaanse kruiden", "provençaalse kruiden", "tijm", "gedroogde tijm", "oregano", "gemberpoeder",

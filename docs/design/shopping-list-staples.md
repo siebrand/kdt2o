@@ -25,7 +25,7 @@ download, and shop-at-picnic use the same list.
 | Salt and pepper | peper en zout, zout, peper |
 | Oil and vinegar | olijfolie, extra vierge olijfolie, azijn, witte wijnazijn, balsamicoazijn, kruidenazijn |
 | Sauces in jars | mosterd, sojasaus, mayonaise, sambal |
-| Stock | groentebouillon, groentebouillonblokje, bouillonblokje, bouillon, visbouillonblokje |
+| Stock | groentebouillon, groentebouillonblokje, bouillonblokje, bouillon, visbouillonblokje, kippenbouillonblokje |
 | Baking | bakpoeder |
 | Dried herbs and spices | cayennepeper, chilivlokken, chilipoeder, chinese vijfkruidenpoeder, italiaanse kruiden, gedroogde italiaanse kruiden, provençaalse kruiden, tijm, gedroogde tijm, oregano, gemberpoeder, kaneelpoeder, kerrie, kerriepoeder, knoflookpoeder, komijn, komijnzaad, kruidnagel, kurkuma, nootmuskaat, paprikapoeder, paprikavlokken, shoarmakruiden, venkelzaad, viskruiden |
 

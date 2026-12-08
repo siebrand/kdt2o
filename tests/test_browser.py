@@ -588,11 +588,11 @@ def test_staples_are_not_on_the_shopping_list(page: Page, server_url: str):
 DESIGN_STAPLES = {
     "peper en zout", "zout", "peper", "olijfolie", "extra vierge olijfolie", "azijn", "witte wijnazijn",
     "balsamicoazijn", "kruidenazijn", "mosterd", "sojasaus", "mayonaise", "sambal", "groentebouillon",
-    "groentebouillonblokje", "bouillonblokje", "bouillon", "visbouillonblokje", "bakpoeder", "cayennepeper",
-    "chilivlokken", "chilipoeder", "chinese vijfkruidenpoeder", "italiaanse kruiden", "gedroogde italiaanse kruiden",
-    "provençaalse kruiden", "tijm", "gedroogde tijm", "oregano", "gemberpoeder", "kaneelpoeder", "kerrie",
-    "kerriepoeder", "knoflookpoeder", "komijn", "komijnzaad", "kruidnagel", "kurkuma", "nootmuskaat", "paprikapoeder",
-    "paprikavlokken", "shoarmakruiden", "venkelzaad", "viskruiden",
+    "groentebouillonblokje", "bouillonblokje", "bouillon", "visbouillonblokje", "kippenbouillonblokje", "bakpoeder",
+    "cayennepeper", "chilivlokken", "chilipoeder", "chinese vijfkruidenpoeder", "italiaanse kruiden",
+    "gedroogde italiaanse kruiden", "provençaalse kruiden", "tijm", "gedroogde tijm", "oregano", "gemberpoeder",
+    "kaneelpoeder", "kerrie", "kerriepoeder", "knoflookpoeder", "komijn", "komijnzaad", "kruidnagel", "kurkuma",
+    "nootmuskaat", "paprikapoeder", "paprikavlokken", "shoarmakruiden", "venkelzaad", "viskruiden",
 }
 
 
