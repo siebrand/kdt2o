@@ -274,6 +274,7 @@ def test_changelog_page_loads(page: Page, server_url: str, path: str):
     expect(page.locator("#changelog-content")).to_contain_text(
         "De belangrijkste verbeteringen voor de planner en recepten.")
     assert page.locator("#changelog-content h2").all_inner_texts() == [
+        "8 december 2026",
         "27 november 2026",
         "25 november 2026",
         "24 november 2026",
@@ -583,11 +584,8 @@ def test_recipe_can_be_left_off_the_shopping_list(page: Page, server_url: str):
     expect(recipe_toggle(page, pizza)).not_to_be_checked()
     expect(recipe_toggle(page, frittata)).to_be_checked()
 
-    page.context.grant_permissions(["clipboard-read", "clipboard-write"])
-    page.locator("#copy-menu-link").click()
-    expect(page.locator("#notifications")).to_contain_text("Koppeling naar menu gekopieerd.")
-    link = page.evaluate("navigator.clipboard.readText()")
-    assert "&skip=" in link
+    link = copied_menu_link(page)
+    assert "#plan=v5." in link and "&skip=" not in link
     # A visitor without a saved plan opens the link.
     page.evaluate("localStorage.clear()")
     page.goto("about:blank")
@@ -611,6 +609,72 @@ def test_recipe_can_be_left_off_the_shopping_list(page: Page, server_url: str):
     expect(page.locator('#planner [data-plan-key="0-diner"]')).not_to_contain_text("Niet op de boodschappenlijst")
     assert [item for item in shopping_items(page) if item.endswith(" champignons")] == [
         "250 gram champignons", "100 gram champignons"]
+
+
+def copied_menu_link(page: Page) -> str:
+    page.context.grant_permissions(["clipboard-read", "clipboard-write"])
+    page.locator("#copy-menu-link").click()
+    expect(page.locator("#notifications")).to_contain_text("Koppeling naar menu gekopieerd.")
+    return page.evaluate("navigator.clipboard.readText()")
+
+
+def test_share_link_is_compact_and_restores_the_week(page: Page, server_url: str):
+    titles = {
+        (0, "lunch"): "Linzensoep",
+        (0, "diner"): "Zalm in mosterdsaus",
+        (1, "diner"): "Viscurry met sperziebonen",
+        (3, "ontbijt"): "Groentemuffins",
+    }
+    old_link = share_url(server_url, titles)
+    meal_count = sum(len(planned_days(BY_TITLE[title], start)) for (start, _), title in titles.items())
+    open_planner(page, old_link, f"{meal_count} maaltijdmomenten gepland.")
+    week = {meal: planned_titles(page, meal) for meal in MEALS}
+    link = copied_menu_link(page)
+    assert "#plan=v5." in link
+    assert len(link) < len(old_link) * 0.75, (len(link), len(old_link))
+
+    page.evaluate("localStorage.clear()")
+    page.goto("about:blank")
+    open_planner(page, link, f"{meal_count} maaltijdmomenten gepland.")
+    assert {meal: planned_titles(page, meal) for meal in MEALS} == week
+
+
+def test_share_link_codes_round_trip(page: Page, server_url: str):
+    page.goto(server_url)
+    result = page.evaluate("""async () => {
+        const plan = await import(new URL("plan.js", document.baseURI).href);
+        const week = {
+            "0-ontbijt": {recipeId: "a", sourceDay: 0},
+            "0-diner": {recipeId: "soep", sourceDay: 0},
+            "2-diner": {recipeId: "soep", sourceDay: 0},
+            "6-lunch": {recipeId: "@token:AbCdEfGh", sourceDay: 6},
+        };
+        const fragment = plan.encodeShareFragment(week, new Set(["soep"]), new Set([0, 123456789, 4294967295]));
+        const decoded = plan.decodeShareFragment("#" + fragment);
+        const broken = [];
+        for (const hash of ["#plan=v5.", "#plan=v5.AAAA", "#plan=v5.!!"]) {
+            try { plan.decodeShareFragment(hash); } catch { broken.push(hash); }
+        }
+        return {
+            plan: decoded.plan,
+            soep: "@token:" + plan.recipeToken("soep"),
+            a: "@token:" + plan.recipeToken("a"),
+            excluded: [...decoded.excludedRecipeIds],
+            codes: [...decoded.itemCodes],
+            broken,
+            none: plan.decodeShareFragment("#iets=anders"),
+        };
+    }""")
+    assert result["plan"] == {
+        "0-ontbijt": {"recipeId": result["a"], "sourceDay": 0},
+        "0-diner": {"recipeId": result["soep"], "sourceDay": 0},
+        "2-diner": {"recipeId": result["soep"], "sourceDay": 0},
+        "6-lunch": {"recipeId": "@token:AbCdEfGh", "sourceDay": 6},
+    }
+    assert result["excluded"] == [result["soep"]]
+    assert result["codes"] == [0, 123456789, 4294967295]
+    assert result["broken"] == ["#plan=v5.", "#plan=v5.AAAA", "#plan=v5.!!"]
+    assert result["none"] is None
 
 
 def test_leaving_a_recipe_off_recounts_the_shared_cracker_batches(page: Page, server_url: str):

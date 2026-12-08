@@ -1,6 +1,6 @@
 import {MESSAGES} from "./messages.js";
 import {createPdf, createSingleRecipePdf} from "./pdf.js";
-import {DAYS, MEALS, PLAN_STORAGE_KEY, PLAN_STORAGE_VERSION, compactPlan, compactShoppingExclusions, dayName, encodeBase64Url, isMultiDay, planKey, planKeyMeal, plannedDays, resolvePlanRecipeTokens, resolveShoppingExclusionTokens, shortDayName} from "./plan.js";
+import {DAYS, MEALS, PLAN_STORAGE_KEY, PLAN_STORAGE_VERSION, compactPlan, compactShoppingExclusions, dayName, encodeShareFragment, isMultiDay, planKey, planKeyMeal, plannedDays, resolvePlanRecipeTokens, resolveShoppingExclusionTokens, shortDayName} from "./plan.js";
 import {nearestMove, planSelectionMove} from "./planning.js";
 import {addPreparationTime, attachSharedRecipeComponents, ingredientLabel, methodSteps, recipeEquipment, recipeIsAvailable, recipeMetadataLabel, recipeSourceUrl, recipeTimingLabel, recipeVariantForDay, shuffleRecipes, sortIngredientsForDisplay} from "./recipes.js";
 import {shoppingCategory, shoppingIngredientLabel} from "./shopping.js";
@@ -42,9 +42,7 @@ let appVersionId = null;
 
 function shareablePlanUrl() {
     const url = new URL(window.location.href);
-    url.hash = "plan=v4." + encodeBase64Url(compactPlan(state.plan));
-    const excluded = compactShoppingExclusions(state.excludedRecipeIds, state.plan);
-    if (excluded) url.hash += "&skip=" + excluded;
+    url.hash = encodeShareFragment(state.plan, state.excludedRecipeIds);
     return url.toString();
 }
 

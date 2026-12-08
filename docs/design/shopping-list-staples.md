@@ -83,7 +83,7 @@ after `plan=v5.`:
 
 | Link | v4 | v5 |
 | --- | --- | --- |
-| Full week, 21 different recipes | about 320 characters | about 220 characters |
+| Full week, 21 different recipes | 287 characters | 196 characters |
 | Each left-out recipe | 9 characters | about 1 character |
 | Each "heb ik al" item | not possible | about 5.3 characters |
 

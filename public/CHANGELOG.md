@@ -2,6 +2,10 @@
 
 De belangrijkste verbeteringen voor de planner en recepten.
 
+## 8 december 2026
+
+- De koppeling naar je weekmenu is ongeveer een derde korter. Oudere koppelingen blijven werken.
+
 ## 27 november 2026
 
 - Heb je de boodschappen voor een recept al in huis? Haal bij de boodschappenlijst het vinkje weg bij dat recept. Het
