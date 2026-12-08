@@ -9,6 +9,23 @@ De belangrijkste verbeteringen voor de planner en recepten.
 - Producten die je meestal in huis hebt, zoals zout, olie, mosterd en gedroogde kruiden, staan niet meer op de
   boodschappenlijst. Onder de lijst zie je hoeveel je ervan nodig hebt, zodat je je voorraad kunt controleren.
 - De koppeling naar je weekmenu is ongeveer een derde korter. Oudere koppelingen blijven werken.
+- Nieuwe recepten:
+  - Bloemkoolpap (ontbijt)
+  - Boerenkoolsandwich met zalm (lunch)
+  - Chili sin carne met guacamole (diner)
+  - Courgetti met gehaktballetjes en groentesaus (diner)
+  - Erwtensoep (lunch)
+  - Gevulde flespompoen (diner)
+  - Gevulde paprika met noten (diner)
+  - Kippensoep met boerenkoolsalade (lunch)
+  - Knolselderij-bloemkoolsoep (lunch)
+  - Mugcake (ontbijt)
+  - Pompoen en kip uit de oven met sperziebonen (diner)
+  - Pompoencake (ontbijt)
+  - Romige spruitjessoep (lunch)
+  - Stamppot met boerenkool en knolselderij (diner)
+  - Vissoep met bloemkoolrijst (diner)
+  - Wortel-gembersoep (lunch)
 
 ## 27 november 2026
 

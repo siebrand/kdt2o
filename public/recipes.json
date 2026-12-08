@@ -14798,7 +14798,7 @@
         "category": "Kruiden en smaakmakers"
       },
       {
-        "raw": "12 lijnzaadcrackers (2 per portie)",
+        "raw": "12 lijnzaadcrackers (elke dag 4)",
         "amount": 12,
         "unit": "",
         "name": "lijnzaadcracker",
@@ -14807,12 +14807,13 @@
         "componentId": "lijnzaadcrackers"
       },
       {
-        "raw": "180 gram boerenkaas (30 gram per portie)",
-        "amount": 180,
-        "unit": "gram",
-        "name": "boerenkaas",
+        "raw": "6 porties crackers met boerenkaas (elke dag 2 porties)",
+        "amount": 6,
+        "unit": "porties",
+        "name": "crackers met boerenkaas",
         "optional": false,
-        "category": "Zuivel en eieren"
+        "category": "Zuivel en eieren",
+        "componentId": "erwtensoep-crackers-met-boerenkaas"
       }
     ],
     "equipment": [
@@ -14820,14 +14821,34 @@
       "koekenpan",
       "staafmixer"
     ],
-    "method": "Snijd de knolselderij, ui, broccoli, prei en courgette in kleine blokjes. Doe de knolselderij, prei, broccoli en courgette in een grote kom en de uienblokjes in een apart kommetje. Vul een grote soeppan met 1 liter water. Voeg de bouillonblokjes toe en laat ze oplossen in het water. Voeg vervolgens de groente uit de grote kom toe en breng aan de kook. Vet ondertussen een kleine koekenpan in met een beetje olijfolie. Bak hierin de ui en geperste knoflook kort aan en voeg dit vervolgens ook toe aan de soeppan. Voeg als laatste de laurierblaadjes toe. Kook de groente beetgaar (ongeveer 10 tot 15 minuten). Verwijder dan de laurierblaadjes en pureer de soep met een staafmixer. Voeg de laurierblaadjes weer toe en doe de hele schouderkarbonade in de soep. Laat dit een uur pruttelen op een laag vuur. Haal na een uur de schouderkarbonade uit de soep, verwijder het bot en snijd het vlees in blokjes. Voeg de stukjes schouderkarbonade toe aan de erwtensoep. Haal de laurierblaadjes weer uit de soep en laat de soep naar wens nog doorpruttelen. Breng de soep op smaak met een beetje kelp, zout en peper. Serveer elke portie met 2 lijnzaadcrackers met 30 gram boerenkaas. Bewaar de rest van de soep in de koelkast.",
+    "method": "Snijd de knolselderij, ui, broccoli, prei en courgette in kleine blokjes. Doe de knolselderij, prei, broccoli en courgette in een grote kom en de uienblokjes in een apart kommetje. Vul een grote soeppan met 1 liter water. Voeg de bouillonblokjes toe en laat ze oplossen in het water. Voeg vervolgens de groente uit de grote kom toe en breng aan de kook. Vet ondertussen een kleine koekenpan in met een beetje olijfolie. Bak hierin de ui en geperste knoflook kort aan en voeg dit vervolgens ook toe aan de soeppan. Voeg als laatste de laurierblaadjes toe. Kook de groente beetgaar (ongeveer 10 tot 15 minuten). Verwijder dan de laurierblaadjes en pureer de soep met een staafmixer. Voeg de laurierblaadjes weer toe en doe de hele schouderkarbonade in de soep. Laat dit een uur pruttelen op een laag vuur. Haal na een uur de schouderkarbonade uit de soep, verwijder het bot en snijd het vlees in blokjes. Voeg de stukjes schouderkarbonade toe aan de erwtensoep. Haal de laurierblaadjes weer uit de soep en laat de soep naar wens nog doorpruttelen. Breng de soep op smaak met een beetje kelp, zout en peper. Serveer de soep elke dag met de crackers met boerenkaas. Bewaar de rest van de soep in de koelkast.",
     "notes": [
       "Let op: slik je schildkliermedicatie? Overleg dan met je arts of je extra jodium door middel van kelp kunt gebruiken."
     ],
     "source": {
       "name": "Voeding Leeft",
       "url": "https://voedingleeft.nl/"
-    }
+    },
+    "components": [
+      {
+        "id": "erwtensoep-crackers-met-boerenkaas",
+        "title": "Crackers met boerenkaas",
+        "yield": 2,
+        "yieldUnit": "porties",
+        "yieldNote": "Voor 2 personen, elke dag bij de soep.",
+        "ingredients": [
+          {
+            "raw": "60 gram boerenkaas",
+            "amount": 60,
+            "unit": "gram",
+            "name": "boerenkaas",
+            "optional": false,
+            "category": "Zuivel en eieren"
+          }
+        ],
+        "method": "Beleg elke dag 4 lijnzaadcrackers met de boerenkaas: 2 crackers met 30 gram kaas per persoon. Serveer ze bij de soep."
+      }
+    ]
   },
   {
     "id": "gevulde-flespompoen",
@@ -15244,7 +15265,7 @@
         "category": "Zuivel en eieren"
       },
       {
-        "raw": "12 lijnzaadcrackers (2 per portie)",
+        "raw": "12 lijnzaadcrackers (elke dag 4)",
         "amount": 12,
         "unit": "",
         "name": "lijnzaadcracker",
@@ -15253,26 +15274,47 @@
         "componentId": "lijnzaadcrackers"
       },
       {
-        "raw": "180 gram boerenkaas (30 gram per portie)",
-        "amount": 180,
-        "unit": "gram",
-        "name": "boerenkaas",
+        "raw": "6 porties crackers met boerenkaas (elke dag 2 porties)",
+        "amount": 6,
+        "unit": "porties",
+        "name": "crackers met boerenkaas",
         "optional": false,
-        "category": "Zuivel en eieren"
+        "category": "Zuivel en eieren",
+        "componentId": "knolselderij-bloemkoolsoep-crackers-met-boerenkaas"
       }
     ],
     "equipment": [
       "soeppan",
       "staafmixer"
     ],
-    "method": "Snijd de uien en tenen knoflook fijn. Schil de knolselderij en snijd hem in kleine blokjes. Was de bloemkool en breek hem in roosjes. Bak de ui en knoflook in een scheutje olijfolie tot de ui glazig is. Bak vervolgens ook de tijm, knolselderij en bloemkool kort mee. Vul de pan met water tot de groente net onder water staat. Breng het water aan de kook, voeg de bouillonblokjes toe en laat de soep zachtjes ongeveer 25 minuten koken. Snijd ondertussen de peterselie fijn. Breng de soep op smaak met peper en (jozo)zout en voeg ook een beetje kelp toe. Pureer de soep en roer vervolgens de nootmuskaat en mosterd erdoor. Bestrooi de soep met wat peterselie en een beetje Parmezaanse kaas. Serveer elke portie met 2 lijnzaadcrackers met 30 gram boerenkaas. Bewaar de rest van de soep in de koelkast.",
+    "method": "Snijd de uien en tenen knoflook fijn. Schil de knolselderij en snijd hem in kleine blokjes. Was de bloemkool en breek hem in roosjes. Bak de ui en knoflook in een scheutje olijfolie tot de ui glazig is. Bak vervolgens ook de tijm, knolselderij en bloemkool kort mee. Vul de pan met water tot de groente net onder water staat. Breng het water aan de kook, voeg de bouillonblokjes toe en laat de soep zachtjes ongeveer 25 minuten koken. Snijd ondertussen de peterselie fijn. Breng de soep op smaak met peper en (jozo)zout en voeg ook een beetje kelp toe. Pureer de soep en roer vervolgens de nootmuskaat en mosterd erdoor. Bestrooi de soep met wat peterselie en een beetje Parmezaanse kaas. Serveer de soep elke dag met de crackers met boerenkaas. Bewaar de rest van de soep in de koelkast.",
     "notes": [
       "Let op: slik je schildkliermedicatie? Overleg dan met je arts of je extra jodium door middel van kelp kunt gebruiken."
     ],
     "source": {
       "name": "Voeding Leeft",
       "url": "https://voedingleeft.nl/"
-    }
+    },
+    "components": [
+      {
+        "id": "knolselderij-bloemkoolsoep-crackers-met-boerenkaas",
+        "title": "Crackers met boerenkaas",
+        "yield": 2,
+        "yieldUnit": "porties",
+        "yieldNote": "Voor 2 personen, elke dag bij de soep.",
+        "ingredients": [
+          {
+            "raw": "60 gram boerenkaas",
+            "amount": 60,
+            "unit": "gram",
+            "name": "boerenkaas",
+            "optional": false,
+            "category": "Zuivel en eieren"
+          }
+        ],
+        "method": "Beleg elke dag 4 lijnzaadcrackers met de boerenkaas: 2 crackers met 30 gram kaas per persoon. Serveer ze bij de soep."
+      }
+    ]
   },
   {
     "id": "mugcake",
@@ -15777,7 +15819,7 @@
         "category": "Vlees, vis en vleesvervangers"
       },
       {
-        "raw": "12 lijnzaadcrackers (2 per portie)",
+        "raw": "12 lijnzaadcrackers (elke dag 4)",
         "amount": 12,
         "unit": "",
         "name": "lijnzaadcracker",
@@ -15786,26 +15828,47 @@
         "componentId": "lijnzaadcrackers"
       },
       {
-        "raw": "180 gram boerenkaas (30 gram per portie)",
-        "amount": 180,
-        "unit": "gram",
-        "name": "boerenkaas",
+        "raw": "6 porties crackers met boerenkaas (elke dag 2 porties)",
+        "amount": 6,
+        "unit": "porties",
+        "name": "crackers met boerenkaas",
         "optional": false,
-        "category": "Zuivel en eieren"
+        "category": "Zuivel en eieren",
+        "componentId": "romige-spruitjessoep-crackers-met-boerenkaas"
       }
     ],
     "equipment": [
       "soeppan met deksel",
       "staafmixer"
     ],
-    "method": "Pel en snipper de ui en pers de knoflook fijn. Verwarm een scheutje olijfolie in een soeppan en bak hierin de ui en knoflook kort glazig. Maak de spruitjes schoon en bak ze kort mee met de ui en knoflook. Voeg het water toe en verkruimel de bouillonblokjes erboven. Breng aan de kook en laat de soep circa 15 tot 20 minuten zachtjes koken met de deksel op de pan, tot de spruitjes gaar zijn. Voeg de mosterd en een beetje kelp toe aan de soep en pureer het geheel. Voeg de crème fraîche of slagroom toe, roer nog eens goed door en breng op smaak met peper en (jozo)zout. Bak eventueel de spekblokjes uit en snijd de bosui in ringetjes; strooi ze over de soep. Serveer elke portie met 2 lijnzaadcrackers met 30 gram boerenkaas. Bewaar de rest van de soep in de koelkast.",
+    "method": "Pel en snipper de ui en pers de knoflook fijn. Verwarm een scheutje olijfolie in een soeppan en bak hierin de ui en knoflook kort glazig. Maak de spruitjes schoon en bak ze kort mee met de ui en knoflook. Voeg het water toe en verkruimel de bouillonblokjes erboven. Breng aan de kook en laat de soep circa 15 tot 20 minuten zachtjes koken met de deksel op de pan, tot de spruitjes gaar zijn. Voeg de mosterd en een beetje kelp toe aan de soep en pureer het geheel. Voeg de crème fraîche of slagroom toe, roer nog eens goed door en breng op smaak met peper en (jozo)zout. Bak eventueel de spekblokjes uit en snijd de bosui in ringetjes; strooi ze over de soep. Serveer de soep elke dag met de crackers met boerenkaas. Bewaar de rest van de soep in de koelkast.",
     "notes": [
       "Let op: slik je schildkliermedicatie? Overleg dan met je arts of je extra jodium door middel van kelp kunt gebruiken."
     ],
     "source": {
       "name": "Voeding Leeft",
       "url": "https://voedingleeft.nl/"
-    }
+    },
+    "components": [
+      {
+        "id": "romige-spruitjessoep-crackers-met-boerenkaas",
+        "title": "Crackers met boerenkaas",
+        "yield": 2,
+        "yieldUnit": "porties",
+        "yieldNote": "Voor 2 personen, elke dag bij de soep.",
+        "ingredients": [
+          {
+            "raw": "60 gram boerenkaas",
+            "amount": 60,
+            "unit": "gram",
+            "name": "boerenkaas",
+            "optional": false,
+            "category": "Zuivel en eieren"
+          }
+        ],
+        "method": "Beleg elke dag 4 lijnzaadcrackers met de boerenkaas: 2 crackers met 30 gram kaas per persoon. Serveer ze bij de soep."
+      }
+    ]
   },
   {
     "id": "stamppot-met-boerenkool-en-knolselderij",
@@ -16286,7 +16349,7 @@
         "category": "Zuivel en eieren"
       },
       {
-        "raw": "12 lijnzaadcrackers (2 per portie)",
+        "raw": "12 lijnzaadcrackers (elke dag 4)",
         "amount": 12,
         "unit": "",
         "name": "lijnzaadcracker",
@@ -16295,12 +16358,13 @@
         "componentId": "lijnzaadcrackers"
       },
       {
-        "raw": "180 gram boerenkaas (30 gram per portie)",
-        "amount": 180,
-        "unit": "gram",
-        "name": "boerenkaas",
+        "raw": "6 porties crackers met boerenkaas (elke dag 2 porties)",
+        "amount": 6,
+        "unit": "porties",
+        "name": "crackers met boerenkaas",
         "optional": false,
-        "category": "Zuivel en eieren"
+        "category": "Zuivel en eieren",
+        "componentId": "wortel-gembersoep-crackers-met-boerenkaas"
       }
     ],
     "equipment": [
@@ -16308,13 +16372,33 @@
       "koekenpan",
       "staafmixer"
     ],
-    "method": "Maak de wortels schoon en snijd ze in plakjes. Pel en snipper de uien. Pel en pers de knoflook fijn. Verwarm de olijfolie in een soeppan en fruit hierin de ui en knoflook aan. Voeg vervolgens de wortels toe en bak ze 3 minuten mee. Schil ondertussen de gember en snijd hem in stukjes. Giet water in de pan tot de groente onder water staat en voeg de gember en de bouillonblokjes toe. Breng aan de kook en kook tot de wortels gaar zijn. Rooster ondertussen de sesamzaadjes kort op laag vuur in een pan zonder olie of boter. Hak de peterselie fijn. Zijn de wortels gaar? Voeg dan een beetje kelp toe en breng op smaak met peper en eventueel (jozo)zout. Pureer de soep met een staafmixer. Serveer de soep met de Griekse yoghurt en bestrooi met sesamzaadjes en peterselie. Serveer elke portie met 2 lijnzaadcrackers met 30 gram boerenkaas. Bewaar de rest van de soep in de koelkast.",
+    "method": "Maak de wortels schoon en snijd ze in plakjes. Pel en snipper de uien. Pel en pers de knoflook fijn. Verwarm de olijfolie in een soeppan en fruit hierin de ui en knoflook aan. Voeg vervolgens de wortels toe en bak ze 3 minuten mee. Schil ondertussen de gember en snijd hem in stukjes. Giet water in de pan tot de groente onder water staat en voeg de gember en de bouillonblokjes toe. Breng aan de kook en kook tot de wortels gaar zijn. Rooster ondertussen de sesamzaadjes kort op laag vuur in een pan zonder olie of boter. Hak de peterselie fijn. Zijn de wortels gaar? Voeg dan een beetje kelp toe en breng op smaak met peper en eventueel (jozo)zout. Pureer de soep met een staafmixer. Serveer de soep met de Griekse yoghurt en bestrooi met sesamzaadjes en peterselie. Serveer de soep elke dag met de crackers met boerenkaas. Bewaar de rest van de soep in de koelkast.",
     "notes": [
       "Let op: slik je schildkliermedicatie? Overleg dan met je arts of je extra jodium door middel van kelp kunt gebruiken."
     ],
     "source": {
       "name": "Voeding Leeft",
       "url": "https://voedingleeft.nl/"
-    }
+    },
+    "components": [
+      {
+        "id": "wortel-gembersoep-crackers-met-boerenkaas",
+        "title": "Crackers met boerenkaas",
+        "yield": 2,
+        "yieldUnit": "porties",
+        "yieldNote": "Voor 2 personen, elke dag bij de soep.",
+        "ingredients": [
+          {
+            "raw": "60 gram boerenkaas",
+            "amount": 60,
+            "unit": "gram",
+            "name": "boerenkaas",
+            "optional": false,
+            "category": "Zuivel en eieren"
+          }
+        ],
+        "method": "Beleg elke dag 4 lijnzaadcrackers met de boerenkaas: 2 crackers met 30 gram kaas per persoon. Serveer ze bij de soep."
+      }
+    ]
   }
 ]
