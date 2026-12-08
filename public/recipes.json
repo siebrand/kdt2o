@@ -14381,7 +14381,7 @@
         "category": "Houdbare producten"
       },
       {
-        "raw": "1 tl chilipoeder/ chilivlokken",
+        "raw": "1 tl chilipoeder",
         "amount": 1,
         "unit": "tl",
         "name": "chilipoeder",
@@ -14479,9 +14479,9 @@
         "category": "Kruiden en smaakmakers"
       },
       {
-        "raw": "optioneel: 2 el crème fraîche of volle yoghurt",
+        "raw": "2 el crème fraîche",
         "amount": 30,
-        "unit": "ml",
+        "unit": "gram",
         "name": "crème fraîche",
         "optional": true,
         "category": "Zuivel en eieren",
@@ -14497,7 +14497,7 @@
         ]
       },
       {
-        "raw": "optioneel: verse koriander",
+        "raw": "verse koriander",
         "amount": 15,
         "unit": "gram",
         "name": "verse koriander",
@@ -14535,7 +14535,7 @@
     ],
     "ingredients": [
       {
-        "raw": "30 gram Parmezaanse kaas (of Pecorino kaas)",
+        "raw": "30 gram Parmezaanse kaas",
         "amount": 30,
         "unit": "gram",
         "name": "Parmezaanse kaas",
@@ -14633,7 +14633,7 @@
         "category": "Groente en fruit"
       },
       {
-        "raw": "400 gram courgettespaghetti (of 2 kleine courgettes)",
+        "raw": "400 gram courgettespaghetti",
         "amount": 400,
         "unit": "gram",
         "name": "courgetti",
@@ -14708,7 +14708,7 @@
         "category": "Groente en fruit"
       },
       {
-        "raw": "1 grote prei of 2 kleine",
+        "raw": "1 grote prei",
         "amount": 1,
         "unit": "",
         "name": "prei",
@@ -15369,7 +15369,7 @@
         "category": "Houdbare producten"
       },
       {
-        "raw": "2 tl kaneel of koekkruiden",
+        "raw": "2 tl kaneel",
         "amount": 2,
         "unit": "tl",
         "name": "kaneelpoeder",
@@ -15468,7 +15468,7 @@
         "category": "Kruiden en smaakmakers"
       },
       {
-        "raw": "1/2 flespompoen (of 500 gram pompoenblokjes)",
+        "raw": "1/2 flespompoen",
         "amount": 0.5,
         "unit": "",
         "name": "flespompoen",
@@ -15486,7 +15486,7 @@
         ]
       },
       {
-        "raw": "4 kip(dij)filets",
+        "raw": "4 kippendijfilets",
         "amount": 400,
         "unit": "gram",
         "name": "kippendijfilet",
@@ -15494,7 +15494,7 @@
         "category": "Vlees, vis en vleesvervangers",
         "alternatives": [
           {
-            "raw": "kipfilet",
+            "raw": "4 kipfilets",
             "amount": 400,
             "unit": "gram",
             "name": "kipfilet",
@@ -15557,7 +15557,7 @@
     ],
     "ingredients": [
       {
-        "raw": "1/2 kleine pompoen (of 500 gram pompoenblokjes)",
+        "raw": "1/2 kleine pompoen",
         "amount": 0.5,
         "unit": "",
         "name": "pompoen",
@@ -15777,7 +15777,7 @@
         "category": "Houdbare producten"
       },
       {
-        "raw": "200 gram crème fraîche of slagroom",
+        "raw": "200 gram crème fraîche",
         "amount": 200,
         "unit": "gram",
         "name": "crème fraîche",
@@ -15803,7 +15803,7 @@
         "category": "Kruiden en smaakmakers"
       },
       {
-        "raw": "optioneel: 4 stengels bosui",
+        "raw": "4 stengels bosui",
         "amount": 4,
         "unit": "",
         "name": "lenteui",
@@ -15811,7 +15811,7 @@
         "category": "Groente en fruit"
       },
       {
-        "raw": "optioneel: 125 gram spekblokjes",
+        "raw": "125 gram spekblokjes",
         "amount": 125,
         "unit": "gram",
         "name": "spekblokjes",
